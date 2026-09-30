@@ -1,7 +1,7 @@
 ---
 title: LLM 交易 Agent 生态
 created: 2026-09-09
-updated: 2026-09-10
+updated: 2026-09-30
 type: concept
 tags: [agent, market, trend, comparison]
 sources: [raw/articles/awesome-trading-agents.md, raw/articles/awesome-llm-trading-agents.md, https://github.com/LLMQuant/awesome-trading-agents, https://github.com/bettyguo/awesome-llm-trading-agents]
@@ -69,6 +69,7 @@ Benchmarks & 方法学
 - **国际数据**：alpaca-mcp-server（美股/期权官方）、financial-datasets（基本面+价格+新闻）、equibles（自托管数据中枢，SEC/FRED/Yahoo→PostgreSQL）、OpenBB（数据层可审计）
 - LLMQuant/data-mcp — "AI-native finance 知识 harness"：50k+ 量化 wiki 语义搜索、SEC 10-K/10-Q 全文、13F 机构持仓三方查询
 - 正好补上 [[public-apis]] 的 A 股数据空缺（public-apis 以国际市场为主）
+- **自建而非官方数据服务的一条路**：[[market-research-cockpit]]（mrd）把十余个公开行情源聚合成一屏驾驶舱，并**同进程内置 MCP server**（5 个公开工具：报价/板块/期货/资金流/快讯，零 Key），DSH 可用 `dsh plugin ... add` 直接消费——是"agent 直接读行情"而非"给策略灌历史数据"的形态
 
 ## 诚实评估：能跑赢市场吗
 - **StockBench（2025，最可信基准）**：82 个交易日（2025-03-03~06-30），**GPT-5/Claude-4/Qwen3/Kimi-K2/GLM-4.5 大多跑不赢 buy-and-hold**，个别风险调整后有小优势

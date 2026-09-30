@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-09-10 | Total pages: 87
+> Last updated: 2026-09-30 | Total pages: 90
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -80,6 +80,9 @@
 - [[lwn-using-llms-python-bugs]] — LWN文章《使用LLMs发现Python C扩展中的Bug》，介绍基于Claude Code插件的系统方法发现并修复Bug成果。
 - [[talk-python-self-hosting]] — 《自主托管应用的未来》（Self-hosting Apps for Python People）播客讨论了如何结合 Docker Compose 和 Tailscale 管理本地服务，提升隐私与可控性。
 - [[awesome-minimax-h3]] — 同作者的 MiniMax H3 视频生成提示词合集，6 大类别（教育/纪录片/动作/喜剧/音乐/社区），早期阶段（2026-08-12 创建）
+- [[market-research-cockpit]] — 一屏式实时行情驾驶舱 mrd（★306，MIT）：全球指数/商品/美债/板块资金流/产业链/大模型 token 追踪，内置零 Key MCP server，作者为"7 个 AI agent 运维的一人公司" Gavin's Lab
+- [[baostock]] — 国内完全免费的 A 股历史数据平台（1990 起 + 5/15/30/60 分钟线、复权因子与三表），日线 17:30 更新，无 tick/Level-2
+- [[pandas-datareader]] — pandas 生态统一取数库：FRED/Stooq/Naver/OECD/World Bank 多源，一个调用返回 DataFrame，不覆盖 A 股
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉

@@ -320,3 +320,24 @@
 - Created: concepts/a-share-trading-tech-routes.md — 五条路线（传统多因子 A / ML 预测 B / RL C / LLM 多智能体 D / LLM×量化混合 E）+ A 股结构约束（T+1、涨跌停、散户主导、程序化新规）
 - 结论推荐：E 为主轴，D（多智能体）改造成研究层，ML 做预测补充；直接 LLM 自动下单不推荐
 - Updated index with summary entry under "Concepts" (Total pages: 86→87)
+
+## [2026-09-15] update | 展开 A 股技术路线 E 的落地细节
+- Updated: concepts/a-share-trading-tech-routes.md — 新增"四、路线 E 落地细节"章节（数据管线/研究层/量化层/因子合成/风控/评价），六小节对应第三节五步，补充内部设计、坑位与取舍
+- 数据管线：日线/财报/龙虎榜/涨跌停标记/新闻的来源表与 key 坑（复权、财报对齐、涨停成交幻觉）
+- 研究层：TradingAgents-CN 多 Agent 改造为事件/情绪打分器，T+1 信号过夜才可用
+- 量化层：Qlib 回测 + XGBoost 预测 + Kelly 半仓/单票上限/回撤熔断
+- 因子合成：LLM 单独成因子列 + 消融实验证明非噪声
+- 风控合规：涨跌停/停牌过滤、程序化新规、ST/退市
+- 评价：S1/S2/S3 样本外 + PBO 校正 + 跑赢 buy-and-hold 基线
+
+## [2026-09-30] ingest | Market Research Cockpit (mrd) + 两个免费数据源（Baostock / pandas_datareader）
+- Source 1: github.com/theBigGavin/marketingdashboard（★306 / fork 53 / MIT / TS / 创建 2026-07-17）README_CN.md 原文 + README.md 英文版独有章节（MCP Server / 架构 / macOS 壳 / 产品边界）
+- Source 2: zhuanlan.zhihu.com/p/1968619133055792462《Baostock：完全免费开源，零门槛接入的量化数据平台》（梨花喵，2025-11-02）
+- Source 3: zhuanlan.zhihu.com/p/341254102《【Python搞量化】pandas_datareader 经济和金融数据读取API介绍》（王几行XING，2021-01-05）
+- Added raw (3): raw/articles/marketing-dashboard-README-2026-09-30.md（中文 README 镜像 + MCP 章节中文转述）、raw/articles/zhihu-baostock-quant-data-2025.md、raw/articles/zhihu-pandas-datareader-2021.md
+- Created (中文): entities/market-research-cockpit.md（功能面/架构与缓存取舍/约 25 个 REST 端点 + 5 个 MCP 工具/DSH 一键安装/定位与局限）、entities/baostock.md、entities/pandas-datareader.md
+- Updated: concepts/a-share-trading-tech-routes.md — 第一节数据分层补免费三源；4.1 数据管线表补"免费替代（历史）"与"实时盯盘（人工）"两行；相关页面补 3 条链接
+- Updated: concepts/llm-trading-ecosystem.md — 数据源与 MCP 层补 mrd（自建聚合面板 + 同进程 MCP，对比 FinanceMCP/mcp-aktools 一类官方数据封装）
+- Updated index: 3 new entity summaries（Total pages: 87→90，header 修正为 90 与实际文件数一致）
+- 抓取备注：知乎直连 curl 403（zh-zse-ck 反爬 + 浏览器项目缺失页面 JS），改用 web_extract 提取正文，zhida 搜索跳转链接已扁平化；mrd 的 raw.githubusercontent 与 api.github.com 均直连成功
+- 未新建概念页（三源信息归入既有 baostock/pandas_datareader 实体 + A 股路线页，不达独立概念阈值）
