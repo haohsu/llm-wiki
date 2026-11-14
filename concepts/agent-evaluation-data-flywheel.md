@@ -99,5 +99,7 @@ confidence: medium
 
 - [[aliyun-ai-agent-handbook]] — 来源全书
 - [[interop-bench]] — 能力基准的另一路线
+- [[personalized-tutoring-agent]] — 教育场景的第一人称交互式评测（模拟学生判分）
+- [[auditable-memory-pyramid]] — 轨迹与证据的另一种分层形态
 - [[agentic-application-architecture]] — 调优层在五责任域中的位置与变更门禁
 - [[agentic-os]] — 证据层（Evidence）是飞轮的原料

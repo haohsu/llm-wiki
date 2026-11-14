@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-14 | Total pages: 97
+> Last updated: 2026-11-14 | Total pages: 100
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -85,6 +85,7 @@
 - [[pandas-datareader]] — pandas 生态统一取数库：FRED/Stooq/Naver/OECD/World Bank 多源，一个调用返回 DataFrame，不覆盖 A 股
 - [[awesome-reverse-engineered]] — 17,681 个逆向工程开源项目索引（12.4M stars 合计），每晚 CI 刷新 + Agent 技能/MCP/单文件脚本三态分发，1.4k stars
 - [[aliyun-ai-agent-handbook]] — 阿里云开源企业级 Agent 全书：30 章 + 3 专题 + 1,906 份开发者调研，覆盖架构/构建/运行/治理/调优全生命周期，3.2k stars，Apache-2.0
+- [[deeptutor]] — HKUDS 智能体原生学习工作区（59k stars）：12 种能力 + 10 种 RAG 引擎 + L1/L2/L3 可审计记忆 + Partners IM + 远程 Hermes 后端，CLI 输出 NDJSON 供其他 Agent 驱动
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉
@@ -106,6 +107,8 @@
 - [[agentic-application-architecture]] — Agentic Application 参考架构：六判定特征、L1–L4 成熟度、「最低充分架构」、五责任域三视图五原则、五类信息对象、Agent Release 六要素
 - [[agentic-os]] — 智能体操作系统：六类跨应用工程约束、三条下沉判据、九类管理对象、三层结构、自治阶梯 L1–L5 与「强制边界 vs 观测边界」
 - [[agent-evaluation-data-flywheel]] — Agent 评估与数据飞轮：会做/做完/稳定交付三层、轨迹→Pipeline→黄金集→Badcase→受控自进化六模块，调研显示人工抽查 55% 而轨迹评估仅 6%
+- [[personalized-tutoring-agent]] — 个性化辅导 Agent：混合个性化引擎（知识 grounding + 学习者记忆）、TutorBench 与第一人称交互评测协议（模拟学生），个性化指标 +10.8%、通用推理 +29.4%
+- [[auditable-memory-pyramid]] — 可审计记忆金字塔：L1 只追加 trace → L2 带证据引用的事实 → L3 跨表面综合，刻意用文件系统而非隐藏向量库，Memory Graph 可视化证据边
 
 ## Comparisons
 

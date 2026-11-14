@@ -361,3 +361,13 @@
 - Updated index: 4 new summaries（Entities +1、Concepts +3），Total pages: 93→97
 - 交叉引用补强：agentic-os ↔ agents-as-customers（Agent 身份/委派链）；data-flywheel ↔ interop-bench（合成基准 vs 生产飞轮的对照）；handbook ↔ knowledge-as-code（Markdown+VitePress 开源维护的样本）
 - 未新建：Jev、Personal Agent、ANOLISA、AgentScope 等仅作章节内实体提及（单源、非本书主轴），未达独立页阈值
+
+## [2026-11-14] ingest | DeepTutor（HKUDS，59k stars 的智能体原生学习工作区）
+- Source: github.com/HKUDS/DeepTutor（★59,000 / fork 7,159 / Apache-2.0 / Python + Next.js / 创建 2025-12-28 / pushed 2026-11-07 / v1.7.0 / 5,111 文件 258MB / 470 open issues）；论文 arXiv 2604.26962（v1 2026-04-10、v3 2026-07-09）；文档站 deeptutor.info
+- 抓取：api.github.com 元数据 + tree（5,111 条目）；raw 拉 README_CN、README、SKILL.md、AGENTS.md、pyproject；精读 README_CN 全文（794 行）、docs-for-dev 的 ARCHITECTURE / RUNTIME_DESIGN / TOOLS_AND_CAPABILITIES / remote-hermes-backend，web_extract 取 arXiv 摘要
+- Added raw (3): deeptutor-README-CN-2026-11-14.md（官方简中 README 镜像）、deeptutor-architecture-docs-2026-11-14.md（四篇开发者文档英文原文拼接）、deeptutor-paper-and-skill-2026-11-14.md（论文摘要 + SKILL.md 交接文档）；均带 source_url/ingested/sha256 并校验通过
+- Created (中文): entities/deeptutor.md（五区域/12 能力/8 用户工具 + 上下文门控工具/10 种 RAG 引擎/版本化索引与 kb eval/Partners 13 渠道/Connected Agents 与远程 Hermes 后端/技能生态与导入安全门/CLI NDJSON 与 session 链/架构与两套契约/部署与多用户/论文/局限）、concepts/personalized-tutoring-agent.md（混合个性化引擎、TutorBench + 第一人称交互评测协议、与 interop-bench 和飞轮的评测谱系对照、风险）、concepts/auditable-memory-pyramid.md（L1/L2/L3、证据边、与 Evidence/飞轮/ handbook 记忆治理对照、扩展性代价）
+- Updated: concepts/agent-evaluation-data-flywheel.md — 关联补 personalized-tutoring-agent 与 auditable-memory-pyramid 两条
+- Updated index: 3 new summaries（Entities +1、Concepts +2），Total pages: 97→100
+- 交叉引用亮点：DeepTutor 的 `hermes_remote` 后端（/v1/runs + SSE + approval + stop，API key 仅环境变量、40 条历史回放、递归护栏）与 [[hermes-web-ui]] 形成「Hermes 被别的 Agent 调用」的对照；技能格式与 [[claude-code-skills]] 同源（Agent-Skills + ClawHub + EduHub）
+- 未新建：EduHub、ClawHub、PageIndex、LightRAG、AgentScope 等依赖项目仅作条目提及，未达独立实体阈值
