@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-14 | Total pages: 93
+> Last updated: 2026-11-14 | Total pages: 97
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -84,6 +84,7 @@
 - [[baostock]] — 国内完全免费的 A 股历史数据平台（1990 起 + 5/15/30/60 分钟线、复权因子与三表），日线 17:30 更新，无 tick/Level-2
 - [[pandas-datareader]] — pandas 生态统一取数库：FRED/Stooq/Naver/OECD/World Bank 多源，一个调用返回 DataFrame，不覆盖 A 股
 - [[awesome-reverse-engineered]] — 17,681 个逆向工程开源项目索引（12.4M stars 合计），每晚 CI 刷新 + Agent 技能/MCP/单文件脚本三态分发，1.4k stars
+- [[aliyun-ai-agent-handbook]] — 阿里云开源企业级 Agent 全书：30 章 + 3 专题 + 1,906 份开发者调研，覆盖架构/构建/运行/治理/调优全生命周期，3.2k stars，Apache-2.0
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉
@@ -102,6 +103,9 @@
 - [[a-share-trading-tech-routes]] — A 股交易决策技术路线：五条路线（多因子/ML/RL/LLM 多智能体/LLM×量化混合）取舍，推荐 LLM 做研究层 + 量化执行
 - [[reverse-engineering-interoperability]] — 逆向工程互操作生态：四层结构（索引/工具/知识/产物）、供应商漂移、互操作法律边界、Agent 如何改变这一层
 - [[interop-bench]] — Interop-Bench 互操作评测：五级双赛道（格式/协议），代码跑通才算分、零 LLM 裁判，试跑显示格式赛道能区分强弱而协议赛道几乎饱和
+- [[agentic-application-architecture]] — Agentic Application 参考架构：六判定特征、L1–L4 成熟度、「最低充分架构」、五责任域三视图五原则、五类信息对象、Agent Release 六要素
+- [[agentic-os]] — 智能体操作系统：六类跨应用工程约束、三条下沉判据、九类管理对象、三层结构、自治阶梯 L1–L5 与「强制边界 vs 观测边界」
+- [[agent-evaluation-data-flywheel]] — Agent 评估与数据飞轮：会做/做完/稳定交付三层、轨迹→Pipeline→黄金集→Badcase→受控自进化六模块，调研显示人工抽查 55% 而轨迹评估仅 6%
 
 ## Comparisons
 

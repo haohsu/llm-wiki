@@ -351,3 +351,13 @@
 - Updated index: 3 new summaries（Entities +1、Concepts +2），Total pages: 90→93
 - 实测核验（api.github.com 2026-11-14）：仓库 1,390 stars/243 forks；README 自报 star 与现实一致（rea 456,759→457,981、yt-dlp 207,473→141,556※youtube-dl、koReader 31,089、MediaCrawler 71,098），故未标注数据失真，仅记录 nightly 漂移
 - 未新建页面：仓库内 top 项目（yt-dlp/vaultwarden/FFmpeg/MediaCrawler 等）仅作条目提及，未达独立实体阈值
+
+## [2026-11-14] ingest | AI Agent Handbook（阿里云，30 章 + 3 专题 + 调研报告）
+- Source: github.com/aliyun/ai-agent-handbook（★3,228 / fork 403 / Apache-2.0 / VitePress / 创建 2026-09-11 / pushed 2026-11-13；582 文件 212MB，84 个 Markdown 约 190 万字节）
+- 抓取方式：api.github.com 取 tree，按 tree 顺序拉回全部 84 个 md 到 scratch，程序化提取标题树（84 文件 / 1,894,618 字节）；精读 README、00-preface、01–02 章全文、03 章 3.1 与 3.2、18 章总览、30 章 30.1/30.2/30.3/30.6/30.7、全书调研报告、构建篇导读
+- Added raw (3): raw/articles/aliyun-ai-agent-handbook-README-2026-11-14.md（README + 阅读指南镜像）、raw/articles/aliyun-ai-agent-handbook-survey-2026-11-14.md（2026 调研报告全文镜像）、raw/articles/aliyun-ai-agent-handbook-toc-2026-11-14.md（程序生成的全书 84 文件标题树，含每文件字符数）；均带 source_url/ingested/sha256
+- Created (中文): entities/aliyun-ai-agent-handbook.md（全书骨架表 30 章逐章一句话 + 五条核心主张 + 调研 7 组数字 + 视角与局限）、concepts/agentic-application-architecture.md（六特征/形态谱系/L1–L4/三视图/五责任域/五原则/五类信息对象/三平面/Runtime vs Sandbox/AI Gateway 三层/Agent Release）、concepts/agentic-os.md（六类约束/三条下沉判据/九类管理对象/三层结构/AI OS 四形态/自治阶梯/强制 vs 观测边界/七个开放问题）、concepts/agent-evaluation-data-flywheel.md（三层问题 + benchmark 快照/两条反馈路径/六模块/调研对照/模型调优三法/受控自进化/与 interop-bench 对照表）
+- Updated: concepts/harness-engineering.md — 新增「企业侧的窄化与责任边界」节（Harness 编排层窄定义、三层否定、五层责任表、八构建对象、四类构建入口含 Hermes 被列为产品化 Harness），补 sources 与 updated
+- Updated index: 4 new summaries（Entities +1、Concepts +3），Total pages: 93→97
+- 交叉引用补强：agentic-os ↔ agents-as-customers（Agent 身份/委派链）；data-flywheel ↔ interop-bench（合成基准 vs 生产飞轮的对照）；handbook ↔ knowledge-as-code（Markdown+VitePress 开源维护的样本）
+- 未新建：Jev、Personal Agent、ANOLISA、AgentScope 等仅作章节内实体提及（单源、非本书主轴），未达独立页阈值
