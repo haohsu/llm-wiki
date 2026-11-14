@@ -1,7 +1,7 @@
 ---
 title: 知识即代码 (Knowledge-as-Code)
 created: 2026-04-13
-updated: 2026-04-13
+updated: 2026-11-14
 type: concept
 tags: [agent, trend, open-source]
 sources: [raw/articles/即刻-ai-agent-markdown-tools-2026-04-13.md]
@@ -28,6 +28,7 @@ sources: [raw/articles/即刻-ai-agent-markdown-tools-2026-04-13.md]
 | 多角色协作 | [[gstack]], [[agency-agents]] | 认知角色模板，覆盖多个职能部门 |
 | 职业技能模块 | [[product-manager-skills]], [[aicmo-marketing]] | PM、营销等领域的技能包 |
 | 代码教育 | [[codebase-to-course]] | 代码仓库转交互式教程 |
+| 领域索引 | [[awesome-reverse-engineered]] | 17.7k 逆向工程项目：一份 entries.json 渲染成 README/站点/技能/MCP |
 
 ## 为什么重要
 
@@ -39,6 +40,8 @@ sources: [raw/articles/即刻-ai-agent-markdown-tools-2026-04-13.md]
 ## 与 Hermes Agent 的关系
 
 Hermes Agent 的 [[claude-code-skills]] 生态本质上也是这个趋势的一部分——用 Markdown/YAML 文件定义 Agent 的行为和知识。区别在于 Hermes 更侧重工作流编排（触发条件、步骤、验证），而上述项目更侧重领域知识的结构化表达。
+
+**分发层正在合流**：[[awesome-reverse-engineered]] 把同一份 `data/entries.json` 渲染成 README、搜索站点、Agent 技能和 MCP Server 四种产物，用每晚 CI 保持同步。这说明"知识即代码"的下一阶段不只是写 .md，而是**维持一个唯一数据源，再按消费端形态分发**——人读 Markdown，Agent 走技能/MCP，两者永不漂移。
 
 ## 开放问题
 

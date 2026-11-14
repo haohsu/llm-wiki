@@ -341,3 +341,13 @@
 - Updated index: 3 new entity summaries（Total pages: 87→90，header 修正为 90 与实际文件数一致）
 - 抓取备注：知乎直连 curl 403（zh-zse-ck 反爬 + 浏览器项目缺失页面 JS），改用 web_extract 提取正文，zhida 搜索跳转链接已扁平化；mrd 的 raw.githubusercontent 与 api.github.com 均直连成功
 - 未新建概念页（三源信息归入既有 baostock/pandas_datareader 实体 + A 股路线页，不达独立概念阈值）
+
+## [2026-11-14] ingest | awesome-reverse-engineered（17.7k 逆向工程索引）+ Interop-Bench
+- Source: github.com/alexgaoth/awesome-reverse-engineered（★1,390 / fork 243 / 创建 2026-10-11 / MIT 代码 + CC0 数据 / Python）；README.zh-CN.md 中文原文 + bench/README.md + bench/DESIGN.md + mcp/README.md + 插件 SKILL.md + data/stats.json + refresh.yml
+- Added raw (2): raw/articles/awesome-reverse-engineered-README-zh-2026-11-14.md（官方简中 README 原文镜像）、raw/articles/awesome-reverse-engineered-interop-bench-design-2026-11-14.md（bench README + DESIGN 英文原文拼接）；两份均带 source_url/ingested/sha256
+- Created (中文): entities/awesome-reverse-engineered.md（17,681 项目/12.4M stars/20 分类表/起死回生 129/四态 Agent 接入/构建管线/entries.json 字段/收录范围与法律/局限）、concepts/reverse-engineering-interoperability.md（四层结构 + 供应商漂移 + 互操作豁免边界 + Agent 三重改变，单源综合故 confidence: medium）、concepts/interop-bench.md（六原则/五级双赛道/试跑矩阵/五条发现/K1-K8 kill criteria 与 K7 失败复盘）
+- Updated: SCHEMA.md — 新增标签组「逆向工程/互操作: reverse-engineering, interoperability, preservation」并把该文件行尾从 CRLF 统一为 LF
+- Updated: concepts/knowledge-as-code.md — 主方向表新增「领域索引」行，正文新增「分发层正在合流」段（单一 entries.json → README/站点/技能/MCP），bump updated
+- Updated index: 3 new summaries（Entities +1、Concepts +2），Total pages: 90→93
+- 实测核验（api.github.com 2026-11-14）：仓库 1,390 stars/243 forks；README 自报 star 与现实一致（rea 456,759→457,981、yt-dlp 207,473→141,556※youtube-dl、koReader 31,089、MediaCrawler 71,098），故未标注数据失真，仅记录 nightly 漂移
+- 未新建页面：仓库内 top 项目（yt-dlp/vaultwarden/FFmpeg/MediaCrawler 等）仅作条目提及，未达独立实体阈值

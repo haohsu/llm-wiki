@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-09-30 | Total pages: 90
+> Last updated: 2026-11-14 | Total pages: 93
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -83,6 +83,7 @@
 - [[market-research-cockpit]] — 一屏式实时行情驾驶舱 mrd（★306，MIT）：全球指数/商品/美债/板块资金流/产业链/大模型 token 追踪，内置零 Key MCP server，作者为"7 个 AI agent 运维的一人公司" Gavin's Lab
 - [[baostock]] — 国内完全免费的 A 股历史数据平台（1990 起 + 5/15/30/60 分钟线、复权因子与三表），日线 17:30 更新，无 tick/Level-2
 - [[pandas-datareader]] — pandas 生态统一取数库：FRED/Stooq/Naver/OECD/World Bank 多源，一个调用返回 DataFrame，不覆盖 A 股
+- [[awesome-reverse-engineered]] — 17,681 个逆向工程开源项目索引（12.4M stars 合计），每晚 CI 刷新 + Agent 技能/MCP/单文件脚本三态分发，1.4k stars
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉
@@ -99,6 +100,8 @@
 - [[agents-as-customers]] — Agent 从工具进化为独立客户实体，自主注册/付费/部署
 - [[llm-trading-ecosystem]] — LLM 交易 Agent 生态（四层：Agents/MCPs/Skills/Benchmarks）：TradingAgents 104k、ai-hedge-fund 63k、TradingAgents-CN 31.7k，诚实评估（StockBench 大多跑不赢 buy-and-hold）与 A 股数据源
 - [[a-share-trading-tech-routes]] — A 股交易决策技术路线：五条路线（多因子/ML/RL/LLM 多智能体/LLM×量化混合）取舍，推荐 LLM 做研究层 + 量化执行
+- [[reverse-engineering-interoperability]] — 逆向工程互操作生态：四层结构（索引/工具/知识/产物）、供应商漂移、互操作法律边界、Agent 如何改变这一层
+- [[interop-bench]] — Interop-Bench 互操作评测：五级双赛道（格式/协议），代码跑通才算分、零 LLM 裁判，试跑显示格式赛道能区分强弱而协议赛道几乎饱和
 
 ## Comparisons
 
