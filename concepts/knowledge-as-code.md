@@ -1,10 +1,10 @@
 ---
 title: 知识即代码 (Knowledge-as-Code)
 created: 2026-04-13
-updated: 2026-11-14
+updated: 2026-11-29
 type: concept
 tags: [agent, trend, open-source]
-sources: [raw/articles/即刻-ai-agent-markdown-tools-2026-04-13.md]
+sources: [raw/articles/即刻-ai-agent-markdown-tools-2026-04-13.md, raw/articles/wechat-gamedev-vfx-sfx-2026-11-29.md, raw/articles/pixelfx-README-2026-11-29.md, raw/articles/earshot-README-2026-11-29.md]
 ---
 
 # 知识即代码 (Knowledge-as-Code)
@@ -29,6 +29,7 @@ sources: [raw/articles/即刻-ai-agent-markdown-tools-2026-04-13.md]
 | 职业技能模块 | [[product-manager-skills]], [[aicmo-marketing]] | PM、营销等领域的技能包 |
 | 代码教育 | [[codebase-to-course]] | 代码仓库转交互式教程 |
 | 领域索引 | [[awesome-reverse-engineered]] | 17.7k 逆向工程项目：一份 entries.json 渲染成 README/站点/技能/MCP |
+| 游戏素材 | [[pixelfx]], [[earshot]], [[elemental-sandbox]] | 素材即代码：特效与音效不是二进制文件而是可参数化的 JS/DSP 代码，见 [[procedural-game-assets]] |
 
 ## 为什么重要
 

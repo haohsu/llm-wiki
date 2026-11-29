@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-14 | Total pages: 100
+> Last updated: 2026-11-29 | Total pages: 104
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -86,6 +86,9 @@
 - [[awesome-reverse-engineered]] — 17,681 个逆向工程开源项目索引（12.4M stars 合计），每晚 CI 刷新 + Agent 技能/MCP/单文件脚本三态分发，1.4k stars
 - [[aliyun-ai-agent-handbook]] — 阿里云开源企业级 Agent 全书：30 章 + 3 专题 + 1,906 份开发者调研，覆盖架构/构建/运行/治理/调优全生命周期，3.2k stars，Apache-2.0
 - [[deeptutor]] — HKUDS 智能体原生学习工作区（59k stars）：12 种能力 + 10 种 RAG 引擎 + L1/L2/L3 可审计记忆 + Partners IM + 远程 Hermes 后端，CLI 输出 NDJSON 供其他 Agent 驱动
+- [[elemental-sandbox]] — Three.js 手写 GLSL 的技能弹道 VFX 试玩场：6 技能 / 938 个实时滑块 / 暂停仍可编辑 / 全程序化几何（★1.25k，MIT）
+- [[pixelfx]] — Patch 的 244 个像素特效库，每个特效都是一小段 JS 代码，双缓冲 + 播种随机 + sprite sheet 导出 + Claude Code 插件（★9.8k，MIT）
+- [[earshot]] — 给编码 Agent 做音效：922 个声音设计从公有领域录音学习、代码合成、听感模型当耳朵，MCP 20 工具（★6k，MIT，纯 CPU）
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉
@@ -109,6 +112,7 @@
 - [[agent-evaluation-data-flywheel]] — Agent 评估与数据飞轮：会做/做完/稳定交付三层、轨迹→Pipeline→黄金集→Badcase→受控自进化六模块，调研显示人工抽查 55% 而轨迹评估仅 6%
 - [[personalized-tutoring-agent]] — 个性化辅导 Agent：混合个性化引擎（知识 grounding + 学习者记忆）、TutorBench 与第一人称交互评测协议（模拟学生），个性化指标 +10.8%、通用推理 +29.4%
 - [[auditable-memory-pyramid]] — 可审计记忆金字塔：L1 只追加 trace → L2 带证据引用的事实 → L3 跨表面综合，刻意用文件系统而非隐藏向量库，Memory Graph 可视化证据边
+- [[procedural-game-assets]] — 素材即代码：3D 特效/2D 像素/声音三条程序化素材路线，共同公式（仓库无二进制素材 + seed 决定一切 + 参数即 API + Agent 一等用户）与出口/评审/许可的分歧
 
 ## Comparisons
 

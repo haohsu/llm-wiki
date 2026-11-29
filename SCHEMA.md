@@ -30,6 +30,7 @@ sources: [raw/articles/source-name.md]
 - **Product**: product, feature, platform, api, tool
 - **Strategy**: strategy, moat, competition, pricing, go-to-market
 - **Creative**: skill, creative, design, prompt-engineering
+- **游戏/媒体素材**: game, vfx, audio, procedural
 - **逆向工程/互操作**: reverse-engineering, interoperability, preservation
 - **Data**: data, dataset, open-data
 - **Meta**: comparison, timeline, controversy, prediction, trend

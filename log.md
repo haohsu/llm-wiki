@@ -371,3 +371,16 @@
 - Updated index: 3 new summaries（Entities +1、Concepts +2），Total pages: 97→100
 - 交叉引用亮点：DeepTutor 的 `hermes_remote` 后端（/v1/runs + SSE + approval + stop，API key 仅环境变量、40 条历史回放、递归护栏）与 [[hermes-web-ui]] 形成「Hermes 被别的 Agent 调用」的对照；技能格式与 [[claude-code-skills]] 同源（Agent-Skills + ClawHub + EduHub）
 - 未新建：EduHub、ClawHub、PageIndex、LightRAG、AgentScope 等依赖项目仅作条目提及，未达独立实体阈值
+
+## [2026-11-29] ingest | 逛逛 GitHub：3 个游戏特效/音效开源项目（Elemental Sandbox / pixelfx / earshot）
+- Source 1: mp.weixin.qq.com 公众号「逛逛 GitHub」原文（正文 1,419 字，web_extract 提取；尾部“关注卡片/不喜欢”UI 文案已删）
+- Source 2: github.com/achrefelouafi/LinearAbiltyCastingThreeJS（★1,254 / fork 240 / MIT / JS / 创建 2026-08-06 / pushed 2026-09-23）README.md 全文
+- Source 3: github.com/patch-gg/pixelfx（★9,780 / fork 1,251 / MIT / JS / 创建 2026-10-30 / pushed 2026-11-13；topics: agent-skills, claude-code-plugin, pixel-art, sprite-sheet, vfx）README.md 全文
+- Source 4: github.com/Leonxlnx/earshot（★6,012 / fork 433 / MIT / Python / 创建 2026-10-15 / pushed 2026-11-22；topics: ai-agents, audio, mcp, sfx）README.md 全文（566 行）
+- Added raw (4): raw/articles/wechat-gamedev-vfx-sfx-2026-11-29.md（文章正文镜像，web_extract 重复的标题行与 URL 行已清理，sha256 已按清理后重算）、raw/articles/elemental-sandbox-README-2026-11-29.md、raw/articles/pixelfx-README-2026-11-29.md、raw/articles/earshot-README-2026-11-29.md（三份官方英文 README 原文镜像）；均带 source_url/ingested/sha256 并落盘后重算校验通过
+- Created (中文): entities/elemental-sandbox.md（6 技能与两种瞄准/938 滑块与暂停可编辑/「设置即 API」「CPU 上不留尺寸」/冰晶三 InstancedMesh/闪电参数空间 ribbon/光束三层加权/范围笼四角色共用 zoneRadius/渲染管线与 draw call 实测/平地面等局限）、entities/pixelfx.md（21 分类 244 特效/color+light 双缓冲/播种随机/act 演出数据与灰阶骨架 sprite sheet 导出/插件市场/以 Hugo Duprez 方法为源/局限）、entities/earshot.md（922 设计 384 族/692 段公有领域录音学习/三类命令面/build 配方与听感闭环/MCP 20 工具与插件/自带验证数字（含 forge 盲测 8/15 等于碰运气）/局限）、concepts/procedural-game-assets.md（三媒介对照表 + 共同公式四条 + 出口/依赖/评审分歧 + 与生成模型路线的分工 + 五个未解问题，单篇文章加三份 README 综合故 confidence: medium）
+- Updated: SCHEMA.md — 新增标签组「游戏/媒体素材: game, vfx, audio, procedural」（先入 taxonomy 再用）
+- Updated: concepts/knowledge-as-code.md — 主方向表新增「游戏素材」行并链到 procedural-game-assets，补三条 raw 到 sources，bump updated
+- Updated index: 4 new summaries（Entities +3、Concepts +1），Total pages 重算为 104（header 由 100 修正，实际文件数 82 entities + 22 concepts）
+- 实测核验（api.github.com 2026-11-29）：三仓库 stars/forks/语言/许可证均与文章口径一致（文章称 earshot「900+ 音效设计」，README 精确为 922 设计 / 384 族，已按 README 写）；文章未提 star 数，故页面上的数字均取自 API
+- 未新建：Hugo Duprez、Sprite Fusion、Patch/patch.gg、Mixamo、CLAP/AudioSet 等仅作方法与依赖来源的提及（单源、非主轴），未达独立实体阈值；Patch 若后续再出现可考虑建页
