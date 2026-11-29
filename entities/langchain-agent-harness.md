@@ -1,7 +1,7 @@
 ---
 title: LangChain Agent Harness 实践
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-11-29
 type: entity
 tags: [company, agent, architecture, product]
 sources: [raw/articles/The Anatomy of an Agent Harness.md, raw/articles/Harness capabilities.md]
@@ -131,3 +131,4 @@ LangChain 的 Deep Agents harness 提供六大能力：
 - [[agent-harness-patterns]] — 实践模式
 - [[openai-harness-engineering]] — OpenAI 实践
 - [[anthropic-agent-harness]] — Anthropic 实践
+- [[ag-ui]] — 把编排过程外化成标准事件流的协议（AG-UI 仓库内含 langgraph 集成）

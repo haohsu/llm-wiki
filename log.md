@@ -384,3 +384,13 @@
 - Updated index: 4 new summaries（Entities +3、Concepts +1），Total pages 重算为 104（header 由 100 修正，实际文件数 82 entities + 22 concepts）
 - 实测核验（api.github.com 2026-11-29）：三仓库 stars/forks/语言/许可证均与文章口径一致（文章称 earshot「900+ 音效设计」，README 精确为 922 设计 / 384 族，已按 README 写）；文章未提 star 数，故页面上的数字均取自 API
 - 未新建：Hugo Duprez、Sprite Fusion、Patch/patch.gg、Mixamo、CLAP/AudioSet 等仅作方法与依赖来源的提及（单源、非主轴），未达独立实体阈值；Patch 若后续再出现可考虑建页
+
+## [2026-11-29] ingest | 逛 GitHub：AG-UI（Agent↔人 交互协议）
+- Source 1: mp.weixin.qq.com/s/ykm5rfoy_fh-2lEinyaaig《Github 18k star，Agent 接前端终于有标准了，MCP 和 A2A 之后的第三块拼图！》（web_extract 超时 → curl + 脚本剔标签；删除「点击上方卡片关注我」、文末 HiAPI 推广位与相关推荐列表，分节标题补 `##`、四处代码补围栏，其余逐字保留）
+- Source 2–5: github.com/ag-ui-protocol/ag-ui 的 docs/spec/1.0 四页全文镜像（changelog / lifecycle / state / interrupt-resume）
+- Added raw (5): raw/articles/wechat-ag-ui-2026-11-29.md（149 行正文）、raw/articles/ag-ui-spec-1.0-{changelog,lifecycle,state,interrupt-resume}-2026-11-29.md；均带 source_url/ingested/sha256，落盘后重算校验通过
+- Created (中文): entities/ag-ui.md（定位与三分层 / 1.0 设计取向表 / 事件家族表 / 运行语义三硬点（outcome 三态、interrupt-resume 覆盖规则与 expiresAt、state 是远端写入）/ 双传输与仓库结构（spec、sdks、middlewares、integrations 约 22 个、apps/dojo、skills）/ 1.0 不兼容改动 / 局限）、concepts/agent-protocol-stack.md（MCP↔A2A↔AG-UI↔A2UI 分层表、为什么第三块晚出现、AG-UI 超出流式的三件事、官方桥表、与 agentic-application-architecture 判定特征的对应、五个开放问题）
+- Updated: index.md（+2 摘要；Total pages 104 → 106，实测 83 entities + 23 concepts）、concepts/agentic-application-architecture.md（关联新增 ag-ui/agent-protocol-stack 一行，bump updated）、entities/langchain-agent-harness.md（相关页面新增 ag-ui 一行，bump updated）
+- 实测核验（api.github.com 2026-11-29）：ag-ui-protocol/ag-ui ★22,095 / fork 2,199 / MIT / TypeScript / 创建 2025-05-07 / pushed 2026-11-27 / 633 open issues；CopilotKit ★39,039。原文标题写「18k star」，属写作时快照，已在页面标注数字漂移
+- 口径差异（已在页面写明）：原文说传输「也可走 WebSocket、webhook」，但 1.0 规范目录只列 HTTP+SSE 与 HTTP+protobuf 两种；原文「900 多」类粗略表述在本篇不适用，事件名与 outcome 语义均按 spec 原文写
+- 未新建：A2A 官方仓库、MCP 规范、A2UI、CopilotKit、Dojo、LangGraph/CrewAI/Mastra 等框架（均属单源提及或被既有页面覆盖，未达独立实体阈值——A2A/A2UI 的语义已并入 agent-protocol-stack）；A2A 若再出现 2 次可单独立页

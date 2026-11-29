@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-29 | Total pages: 104
+> Last updated: 2026-11-29 | Total pages: 106
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -89,6 +89,7 @@
 - [[elemental-sandbox]] — Three.js 手写 GLSL 的技能弹道 VFX 试玩场：6 技能 / 938 个实时滑块 / 暂停仍可编辑 / 全程序化几何（★1.25k，MIT）
 - [[pixelfx]] — Patch 的 244 个像素特效库，每个特效都是一小段 JS 代码，双缓冲 + 播种随机 + sprite sheet 导出 + Claude Code 插件（★9.8k，MIT）
 - [[earshot]] — 给编码 Agent 做音效：922 个声音设计从公有领域录音学习、代码合成、听感模型当耳朵，MCP 20 工具（★6k，MIT，纯 CPU）
+- [[ag-ui]] — Agent↔人的交互协议（MCP/A2A 之后第三块拼图）：1.0 用 BCP 14 写行为规范、事件家族 + 双传输、状态双向、前端定义工具、interrupt/resume 人在回路（★22k，MIT，约 22 个框架集成）
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉
@@ -113,6 +114,7 @@
 - [[personalized-tutoring-agent]] — 个性化辅导 Agent：混合个性化引擎（知识 grounding + 学习者记忆）、TutorBench 与第一人称交互评测协议（模拟学生），个性化指标 +10.8%、通用推理 +29.4%
 - [[auditable-memory-pyramid]] — 可审计记忆金字塔：L1 只追加 trace → L2 带证据引用的事实 → L3 跨表面综合，刻意用文件系统而非隐藏向量库，Memory Graph 可视化证据边
 - [[procedural-game-assets]] — 素材即代码：3D 特效/2D 像素/声音三条程序化素材路线，共同公式（仓库无二进制素材 + seed 决定一切 + 参数即 API + Agent 一等用户）与出口/评审/许可的分歧
+- [[agent-protocol-stack]] — Agent 协议栈分层：MCP（Agent↔工具）/A2A（Agent↔Agent）/AG-UI（Agent↔人）+ A2UI，官方桥（a2a/mcp/a2ui middleware）与注册中心之争
 
 ## Comparisons
 

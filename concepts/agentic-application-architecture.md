@@ -1,7 +1,7 @@
 ---
 title: Agentic Application 参考架构
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-11-29
 type: concept
 tags: [architecture, agent, platform, tool, trend]
 sources: [raw/articles/aliyun-ai-agent-handbook-README-2026-11-14.md, raw/articles/aliyun-ai-agent-handbook-toc-2026-11-14.md]
@@ -134,3 +134,4 @@ confidence: medium
 - [[agentic-os]] — 从应用架构继续下沉到系统层
 - [[agent-evaluation-data-flywheel]] — 调优层的具体方法
 - [[claude-code-skills]] — Coding Agent 作为被验证的工程样本
+- [[ag-ui]]、[[agent-protocol-stack]] — 「可暂停/恢复」特征在 Agent↔人协议上的落点（interrupt/resume、状态双向）
