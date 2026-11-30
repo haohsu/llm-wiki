@@ -1,7 +1,7 @@
 ---
 title: pmwiki-skill
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-11-29
 type: entity
 tags: [open-source, agent, tool, product]
 sources: [https://github.com/etrobot/pmwiki-skill]
@@ -117,9 +117,9 @@ SKILL_ops.md 提供决策矩阵，指导何时引入：
 
 按产品类型、用户规模、成本控制、团队能力综合判断。
 
-## 与 [[llm-wiki]] 的对比
+## 与 llm-wiki 的对比
 
-| 维度 | pmwiki-skill | [[llm-wiki]] |
+| 维度 | pmwiki-skill | llm-wiki（本 wiki） |
 |------|-------------|------|
 | 定位 | 项目文档 Wiki | 知识库 Wiki |
 | 内容 | 架构/数据/业务/交互/QA | AI/ML 研究、实体、概念 |
@@ -145,7 +145,7 @@ SKILL_ops.md 提供决策矩阵，指导何时引入：
 
 ## 相关页面
 
-- [[llm-wiki]] — 同类知识库系统，但面向研究而非项目文档
+- llm-wiki — 同类知识库系统（本 wiki 即按此模式维护），面向研究而非项目文档
 - [[knowledge-as-code]] — pmwiki-skill 是知识结构化的实践
 - [[harness-engineering]] — 文档是 Agent Harness 的重要组成部分
 - [[agents-md]] — pmwiki-skill 的 README.md 门面设计与 agents.md 理念相通

@@ -1,7 +1,7 @@
 ---
 title: Harness
 created: 2026-05-31
-updated: 2026-05-31
+updated: 2026-11-29
 type: entity
 tags: [agent, tool, open-source, prompt-engineering]
 sources: [https://github.com/revfactory/harness]
@@ -75,7 +75,7 @@ Harness 位于 Claude Code 生态的 **L3 元工厂层**——生成其他 Harne
 | 层级 | 功能 | 同层项目 |
 |------|------|----------|
 | **L3 元工厂 / 团队架构工厂** (Harness) | 领域描述 → Agent 团队 + 技能，6 种架构模式 | — |
-| L3 元工厂 / 运行时配置工厂 | 确定性、可重复的运行时配置 | [[archon]] |
+| L3 元工厂 / 运行时配置工厂 | 确定性、可重复的运行时配置 | Archon |
 | L3 元工厂 / Codex 运行时移植 | 同概念的 Codex 版本 | meta-harness |
 | L2 跨 Harness 工作流 | 跨 Harness 标准化 skills/rules/hooks | ECC |
 

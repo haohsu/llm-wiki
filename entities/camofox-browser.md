@@ -1,7 +1,7 @@
 ---
 title: camofox-browser
 created: 2026-07-07
-updated: 2026-07-07
+updated: 2026-11-29
 type: entity
 tags: [tool, open-source, agent, product]
 sources: [raw/articles/camofox-browser-README.md]
@@ -9,7 +9,7 @@ sources: [raw/articles/camofox-browser-README.md]
 
 # camofox-browser
 
-面向 AI Agent 的反检测无头浏览器服务器，基于 Camoufox（Firefox 分支，指纹欺骗做在 C++ 层）。由 [[askjo]] 团队（jo-inc）出品，MIT 协议，Node.js 实现。
+面向 AI Agent 的反检测无头浏览器服务器，基于 Camoufox（Firefox 分支，指纹欺骗做在 C++ 层）。由 askjo（jo-inc）团队出品，MIT 协议，Node.js 实现。
 
 ## Stats
 
@@ -25,7 +25,7 @@ sources: [raw/articles/camofox-browser-README.md]
 
 给 Agent 用的"能上真实网页"的浏览器 API。要解决的问题：Playwright 直接被拦、无头 Chrome 被指纹识别、stealth 插件反而成了新指纹。方案是把 Camoufox（把 `navigator.hardwareConcurrency`、WebGL、AudioContext、屏幕几何、WebRTC 全部在 JS 执行前就在 C++ 层伪造）包成 REST API，暴露给 Agent 用。
 
-跟 [[browser-use]]、Playwright 官方 MCP 之类的差异：不是给 Agent 一堆 Playwright API，而是**用无障碍树快照 + 稳定 ref**（`e1`/`e2`/`e3`）替代 HTML DOM，token 消耗降 ~90%，同时可靠地点击/输入。
+跟 browser-use、Playwright 官方 MCP 之类的差异：不是给 Agent 一堆 Playwright API，而是**用无障碍树快照 + 稳定 ref**（`e1`/`e2`/`e3`）替代 HTML DOM，token 消耗降 ~90%，同时可靠地点击/输入。
 
 ## 核心特性
 
@@ -98,4 +98,4 @@ npm install && npm start    # 首次会下 ~300MB Camoufox 二进制
 
 - [[hermes-web-ui]] —— Hermes Agent 的 browser 工具场景可作后端
 - [[tavily-ai-skills]] —— 结构化抓取的另一路
-- [[browser-use]] —— Agent 驱动浏览器的另一实现（如存在）
+- browser-use —— Agent 驱动浏览器的另一实现（本 wiki 暂未立页，见 `_meta/pending-pages.md`）

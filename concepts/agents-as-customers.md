@@ -20,7 +20,7 @@ AI Agent 从"人类的工具"进化为"独立的客户实体"——自主注册�
 
 新模式下，Agent 自身就是客户：
 - Agent 自主注册账户（如 [[cloudflare-agent-customers]]）
-- Agent 自主完成支付（与 [[stripe]] 等支付网关对接）
+- Agent 自主完成支付（与 Stripe 等支付网关对接）
 - Agent 自主获取凭证并部署（API Token、域名等）
 
 ## 关键案例

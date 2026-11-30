@@ -1,7 +1,7 @@
 ---
 title: IP Character Designer
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-11-29
 type: entity
 tags: [tool, agent, open-source, product]
 sources: [https://github.com/Beatatata/ip-character-designer]
@@ -87,7 +87,7 @@ Step 6: 调用生图（即梦CLI / ListenHub / 纯提示词）
 
 - 属于 [[claude-code-skills]] / Cola Skill 生态中的创意设计类技能
 - 与 [[huashu-design]] 互补：huashu-design 做 HTML 原型/动画，ip-character-designer 做 IP 角色生图提示词
-- 与 [[baoyu-comic]] 方向相近：baoyu-comic 做知识漫画分镜，ip-character-designer 做品牌 IP 角色设计
+- 与 [[baoyu-skills|baoyu-comic]] 方向相近：baoyu-comic 做知识漫画分镜，ip-character-designer 做品牌 IP 角色设计
 - 提示词依赖即梦（Dreamina）/ Lovart 等 AI 生图工具，属于 [[ai-image-generation]] 生态的下游应用
 
 ## 局限性

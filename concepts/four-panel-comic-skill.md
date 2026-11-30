@@ -1,7 +1,7 @@
 ---
 title: 四格漫画 Skill（开源四格漫画生成方法论）
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-11-29
 type: concept
 tags: [skill, creative, prompt-engineering, agent]
 sources: [entities/sensenova-image-api.md]
@@ -87,9 +87,9 @@ sources: [entities/sensenova-image-api.md]
 
 ## 与相关技能的关系
 
-- [[baoyu-comic]] — [[baoyu-skills]] 中的知识漫画技能，5 种画风 × 7 种语调 × 6 种布局，是更完整的漫画生成系统
+- [[baoyu-skills|baoyu-comic]] — [[baoyu-skills]] 中的知识漫画技能，5 种画风 × 7 种语调 × 6 种布局，是更完整的漫画生成系统
 - [[ip-character-designer]] — IP 角色设计技能，10 种画风，侧重品牌 IP 而非故事漫画
-- [[baoyu-infographic]] — 信息图生成，同属视觉内容创作工具链
+- [[baoyu-skills|baoyu-infographic]] — 信息图生成，同属视觉内容创作工具链
 - [[ai-image-generation]] — 底层图像生成 provider 支撑
 - [[sensenova-image-api]] — 实际使用的图像生成 API（商汤 SenseNova，sensenova-u1-fast）
 - [[knowledge-as-code]] — 本技能是"将漫画创作知识编码为 Agent 可执行指令"的典型实例

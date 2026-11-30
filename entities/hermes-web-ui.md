@@ -1,7 +1,7 @@
 ---
 title: EKKOLearnAI/hermes-web-ui
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-11-29
 type: entity
 tags: [open-source, tool, product, agent]
 sources: [https://github.com/EKKOLearnAI/hermes-web-ui]
@@ -135,7 +135,7 @@ WEBUI_IMAGE=ekkoye8888/hermes-web-ui:latest docker compose up -d hermes-agent he
 
 ## 生态关系
 
-- 是 [[hermes-agent]] 的官方 Web 前端
+- 是 Hermes Agent 的官方 Web 前端
 - 属于 [[claude-code-skills]] 生态的基础设施层——为 Hermes Agent 提供可视化管理
 - 与 [[9router]] 互补——9Router 管理 LLM 请求路由，hermes-web-ui 管理 Agent 会话与配置
 - 多 Agent 可扩展设计，Hermes 是第一个集成

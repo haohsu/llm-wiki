@@ -1,7 +1,7 @@
 ---
 title: Awesome GPT Image 2
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-11-29
 type: entity
 tags: [open-source, multimodal, tool]
 sources: [https://github.com/ZeroLu/awesome-gpt-image]
@@ -70,7 +70,7 @@ GPT Image 2 提示词精选合集，收录来自 X (Twitter) 和社区创作者�
 - [[ai-image-generation]] — AI 图像生成 provider 对比总览，GPT Image 2 是 OpenAI 的最新图像模型
 - [[awesome-seedance]] — 同类提示词精选集，聚焦 Seedance 2.0 视频生成
 - [[awesome-happy-horse]] — 同类提示词精选集，Happy Horse 创意提示词
-- [[stable-diffusion-image-generation]] — 开源图像生成方案对比
+- 开源图像生成方案（Stable Diffusion 等）——已并入 [[ai-image-generation]] 的 provider 对比，未单独成页
 
 ## 局限性
 

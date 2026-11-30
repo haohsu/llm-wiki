@@ -7,6 +7,8 @@ Personal knowledge base and startup intelligence. Covers AI/ML trends, market op
 - File names: lowercase, hyphens, no spaces (e.g., `openai-company.md`)
 - Every wiki page starts with YAML frontmatter (see below)
 - Use `[[wikilinks]]` to link between pages (minimum 2 outbound links per page)
+- **Only link to pages that exist.** A passing mention of something without its own page gets plain text, not `[[...]]` — otherwise lint reports a broken link that no one intends to fix. Track such names in `_meta/pending-pages.md` so a future ingest knows the page is worth creating once the entity appears in a second source.
+- Alias form is allowed for pages that cover a sub-item: `[[baoyu-skills|baoyu-comic]]` (target must still exist; lint parses up to the `|`).
 - When updating a page, always bump the `updated` date
 - Every new page must be added to `index.md` under the correct section
 - Every action must be appended to `log.md`

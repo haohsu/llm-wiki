@@ -1,7 +1,7 @@
 ---
 title: FreeLLMAPI
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2026-11-29
 type: entity
 tags: [open-source, tool, product, api, agent]
 sources: [raw/articles/freellmapi-README.md]
@@ -129,8 +129,8 @@ docker compose up -d
 ## 相关页面
 
 - [[9router]] — 同类 AI 路由工具（40+ 提供商，Token 节省）
-- [[openrouter]] — FreeLLMAPI 上游提供商之一
-- [[hermes-agent]] — 兼容 FreeLLMAPI 作为后端
+- OpenRouter — FreeLLMAPI 上游提供商之一
+- Hermes Agent — 兼容 FreeLLMAPI 作为后端
 - [[claude-code-skills]] — FreeLLMAPI 支持 Anthropic API 供 Claude Code 使用
-- [[llama-cpp]] — 可作为 FreeLLMAPI 的自定义提供商
+- llama.cpp — 可作为 FreeLLMAPI 的自定义提供商
 - [[harness-engineering]] — FreeLLMAPI 是 Agent Harness 的"LLM 基础设施"组件

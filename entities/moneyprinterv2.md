@@ -1,7 +1,7 @@
 ---
 title: MoneyPrinter V2
 created: 2026-07-05
-updated: 2026-07-05
+updated: 2026-11-29
 type: entity
 tags: [open-source, tool, product, agent]
 sources: [raw/articles/moneyprinterv2-README.md]
@@ -113,5 +113,5 @@ python src/main.py
 - [[baoyu-skills]] — 同类内容生成+多平台发布技能包
 - [[seedance-product-video]] — 另一种视频生成方向（产品宣传）
 - [[ai-image-generation]] — 视频/图像生成技术生态
-- [[youtube-content]] — YouTube 内容相关技能
-- [[xurl]] — Twitter/X 相关工具
+- youtube-content — YouTube 内容相关技能（Hermes 内置技能，非 wiki 页）
+- xurl — Twitter/X 相关工具（Hermes 内置技能，非 wiki 页）

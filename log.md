@@ -405,3 +405,12 @@
 - 实测核验（2026-11-29）：npm `@alipay/alipay-aipay` 存在，latest 2.0.2（发布 2026-11-28），maintainers 含 `pub_alipay_npm`、fengmk2、killagu → 官方 scope；官网页脚主体「支付宝（杭州）数字服务技术有限公司」、备案 沪ICP备15027489号
 - 口径差异（已写进页面）：文章「审核通过前每天只能收 1000 块」在官方 llms-full.txt（1.38 MB）中**检索不到**任何 1000 元/日限额条目 → 记为作者个人经验、不作规则；文章提到的 `agy` 是 Google Antigravity CLI（Gemini 系编码 Agent）
 - 未新建：Agent Pay / Skill Pay / Machine Pay / Token Pay 各自的产品页（本篇只作矩阵一行，均属单源文档、非本次主轴；若后续出现独立材料再拆页）；支付宝公司、蚂蚁集团等主体页
+
+## [2026-11-29] lint | 修复 19 个硬性断链（HARD 19 → 0）
+- 处置策略（三选一，按目标页是否存在）：① 有覆盖页 → 别名重定向；② 无页且属单源提及 → 改纯文本并记入待建队列；③ 达到阈值才建新页
+- 别名重定向 (3 处): awesome-gpt-image 的 stable-diffusion-image-generation → [[ai-image-generation]]（内容已被覆盖）；ip-character-designer、four-panel-comic-skill 的 baoyu-comic / baoyu-infographic → [[baoyu-skills|baoyu-comic]]、[[baoyu-skills|baoyu-infographic]]（baoyu-skills 页已含这两个子技能条目；lint 解析到 `|` 为止，别名安全）
+- 改纯文本 (16 处): camofox-browser 的 askjo、browser-use（2 处）；cloudflare-agent-customers + agents-as-customers 的 stripe；freellmapi 的 openrouter / hermes-agent / llama-cpp；hermes-web-ui 的 hermes-agent；moneyprinterv2 的 youtube-content / xurl；pmwiki-skill 的 llm-wiki（3 处，含表头）；revfactory-harness 的 archon
+- 新增 `_meta/pending-pages.md`：11 个「被提及但未达建页阈值」的名字，含出现位置、暂不建页理由、建页触发条件（第二独立来源或成为 ingest 主轴）
+- Updated SCHEMA.md 约定：wikilink 只指向已存在页面；提及未立页实体用纯文本并登记待建队列；允许 `[[slug|显示名]]` 别名形式（lint 兼容）
+- Updated (bump updated, 10 个页面): awesome-gpt-image、ip-character-designer、four-panel-comic-skill、camofox-browser（07-07）、cloudflare-agent-customers（05-01）、freellmapi（07-05）、hermes-web-ui、moneyprinterv2（07-05）、pmwiki-skill、revfactory-harness（05-31）
+- 结果：HARD 0；pages 107；index 无需改动（未新增页面）；SOFT 26（其中 orphan 22、oversize 2、tag 越界 2）留作下一轮

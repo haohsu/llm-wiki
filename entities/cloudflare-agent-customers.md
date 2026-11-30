@@ -1,7 +1,7 @@
 ---
 title: Cloudflare Agent Customers
 created: 2026-05-01
-updated: 2026-05-01
+updated: 2026-11-29
 type: entity
 tags: [company, agent, platform, product]
 sources: [raw/articles/cloudflare-agents-as-customers-2026-05-01.md]
@@ -17,7 +17,7 @@ sources: [raw/articles/cloudflare-agents-as-customers-2026-05-01.md]
 Agent 可以自主完成以下操作：
 
 1. **创建 Cloudflare 账户** — Agent 自行注册，无需人类代劳
-2. **开通付费订阅** — 与 [[stripe]] 合作，Agent 可自主完成支付流程
+2. **开通付费订阅** — 与 Stripe 合作，Agent 可自主完成支付流程
 3. **注册域名** — Agent 可自主选择和注册域名
 4. **获取 API Token** — 立即获取凭证部署代码
 
