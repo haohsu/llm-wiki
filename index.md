@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-29 | Total pages: 107
+> Last updated: 2026-11-29 | Total pages: 108
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -116,6 +116,7 @@
 - [[auditable-memory-pyramid]] — 可审计记忆金字塔：L1 只追加 trace → L2 带证据引用的事实 → L3 跨表面综合，刻意用文件系统而非隐藏向量库，Memory Graph 可视化证据边
 - [[procedural-game-assets]] — 素材即代码：3D 特效/2D 像素/声音三条程序化素材路线，共同公式（仓库无二进制素材 + seed 决定一切 + 参数即 API + Agent 一等用户）与出口/评审/许可的分歧
 - [[agent-protocol-stack]] — Agent 协议栈分层：MCP（Agent↔工具）/A2A（Agent↔Agent）/AG-UI（Agent↔人）+ A2UI，官方桥（a2a/mcp/a2ui middleware）与注册中心之争
+- [[codex-skill-ecosystem]] — Codex 技能机制（名字进上下文、正文按需读取）+ 四条获取渠道（内置/官方精选 39/社区/官方插件 65）+ 双路径坑 + 10 个技能实测耗时（含 writing-plans 归属讹传的核对）
 
 ## Comparisons
 

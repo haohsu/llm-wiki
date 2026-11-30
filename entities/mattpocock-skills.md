@@ -1,10 +1,10 @@
 ---
 title: mattpocock/skills
 created: 2026-05-01
-updated: 2026-05-01
+updated: 2026-11-29
 type: entity
 tags: [tool, agent, open-source]
-sources: [raw/articles/jike-github-trending-2026-05-01.md, raw/articles/mattpocock-skills-readme-2026-05-01.md]
+sources: [raw/articles/jike-github-trending-2026-05-01.md, raw/articles/mattpocock-skills-readme-2026-05-01.md, raw/articles/wechat-codex-10-skills-2026-11-29.md]
 ---
 
 # mattpocock/skills
@@ -103,3 +103,10 @@ npx skills@latest add mattpocock/skills
 - 与 [[claude-code-skills]] 生态高度相关
 - `/grill-with-docs` 的共享语言理念与 [[knowledge-as-code]] 趋势一致
 - `/tdd` 与 [[andrej-karpathy-skills]] 中的测试优先原则呼应
+- 2026-11 外部实测见 [[codex-skill-ecosystem]]：teach / handoff 在 Codex 上跑通
+
+## 2026-11 仓库现状（API 核对）
+
+- 仓库已重组为分类目录：`skills/engineering/*`（to-spec、to-tickets、implement-spec、tdd、pr、research、wizard 等）与 `skills/productivity/*`（teach、handoff、claude-handoff）。
+- **`writing-plans` 不在本仓库**——它在 [[superpowers]]。有文章把 `npx skills add mattpocock/skills --skill writing-plans` 当作本仓库技能，属于讹传，照抄会装不上。
+- 本页上面「技能清单（15 个）」是 2026-05 的快照，与当前目录命名（grill-me → grill-with-docs 等）已有出入，引用时以仓库为准。

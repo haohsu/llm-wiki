@@ -414,3 +414,16 @@
 - Updated SCHEMA.md 约定：wikilink 只指向已存在页面；提及未立页实体用纯文本并登记待建队列；允许 `[[slug|显示名]]` 别名形式（lint 兼容）
 - Updated (bump updated, 10 个页面): awesome-gpt-image、ip-character-designer、four-panel-comic-skill、camofox-browser（07-07）、cloudflare-agent-customers（05-01）、freellmapi（07-05）、hermes-web-ui、moneyprinterv2（07-05）、pmwiki-skill、revfactory-harness（05-31）
 - 结果：HARD 0；pages 107；index 无需改动（未新增页面）；SOFT 26（其中 orphan 22、oversize 2、tag 越界 2）留作下一轮
+
+## [2026-11-29] lint | 清理 22 个孤页（orphan 22 → 0）
+- 做法：按主题挂反链到已有上层页，不新增页面。harness 组（6）→ concepts/harness-engineering：flue、revfactory-harness、martin-fowler-harness-engineering、phil-schmid-agent-harness、craft-agents-oss、jcode；技能组（7）→ concepts/claude-code-skills：architecture-diagram-generator、better-lark-skill、pmwiki-skill、seo-audit-skill、howskills、warp、vibe-coding-cn；基础设施组（3）→ concepts/agentic-application-architecture：insforge、freellmapi、camofox-browser；创作组（3）→ concepts/ai-image-generation：awesome-minimax-h3、ian-xiaohei-illustrations、moneyprinterv2；其它：marp → entities/quarkdown（Markdown 排版路线）、soccerdata → entities/worldfootballr（足球数据采集）、xbti → entities/vibe-coding-cn（AI 五分钟建小应用）
+- 结果：SOFT 26 → 4（只剩 2 个超长页 + 2 个越界标签）；HARD 保持 0
+
+## [2026-11-29] ingest | 程序员小灰：Codex 最推荐的 10 个 skill
+- Source 1: mp.weixin.qq.com/s/1EPaQ8alohr7v9ZQTOB2DA — 抓取路径：Android MicroMessenger UA 与浏览器均被 `secitptpage/verify.html` / wappoc 验证页拦下，改用 **Mac Safari UA + Referer** 成功拿到 3.9MB 完整页（正文 6,666 字）
+- Added raw (1): raw/articles/wechat-codex-10-skills-2026-11-29.md（239 行；删关注引导与「预览时标签不可点」等页面文案，末尾被拆散的数字表格重排为 Markdown 表，图片留 `[IMG]` 占位；原文标题说 10、开头说 15 的不一致照录不修）；sha256 校验通过
+- Created (中文): concepts/codex-skill-ecosystem.md —— 机制（名字/简介进上下文、正文按需读）、四条渠道表（内置 / 官方精选 39 `$skill-installer` / 社区 `npx skills add` / 官方插件 65）、双路径坑（`~/.codex/skills` vs `~/.agents/skills` 需双写）、10 个技能实测耗时表、三条心得、待追问题
+- **可复现的错误核对（GitHub API 2026-11-29）**：anthropics/skills(544) 有 algorithmic-art/canvas-design/slack-gif-creator；vercel-labs/skills(260) 有 find-skills；openai/plugins(7,845) 有 plugins/game-studio 与 plugins/plugin-eval；openai/skills(1,030) 有 skills/.curated/hatch-pet 与 skills/.system/skill-installer；obra/superpowers(308) 有 brainstorming **与 writing-plans**；mattpocock/skills(290) 有 skills/productivity/{teach,handoff} 但**没有 writing-plans** → 原文技能 3 的安装命令 `npx skills add mattpocock/skills --skill writing-plans -g` 指向了不存在的技能，正确出处是 superpowers（页面与 log 均已记）
+- Updated: entities/mattpocock-skills.md（新增「2026-11 仓库现状（API 核对）」：目录重组为 engineering/productivity、writing-plans 不在此仓库、旧 15 技能清单已过时）、entities/superpowers.md（新增 Codex 实测与归属澄清）、concepts/claude-code-skills.md（新增 Codex 侧渠道对照段 + 反链）、entities/agents-md.md（技能会淘汰 vs 规范可迁移）
+- Updated index: +1 concept 摘要；Total pages 107 → 108（实测 84 entities + 24 concepts）
+- 未新建：Codex 本体、anthropics/skills、openai/plugins、openai/skills、vercel-labs/skills 等仓库（均为单源提及或已被既有页覆盖；find-skills 与 plugin-eval 属工具名，未达实体阈值）

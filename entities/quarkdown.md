@@ -25,3 +25,4 @@ Quarkdown 是一个基于 Markdown 的现代排版系统，支持编译为书籍
 - 属于 [[knowledge-as-code]] 趋势中的"Markdown 排版"方向
 - 与 [[llms-txt]] 一样推动 Markdown 成为通用信息载体
 - Agent 可用它自动生成格式化文档
+- 与 [[marp]] 同属「Markdown 排版」路线：marp 专做幻灯片（Markdown → PPT），Quarkdown 覆盖书籍/论文/交互式演示

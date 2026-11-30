@@ -158,3 +158,4 @@ Vibe Coding 指南的「术」（明确写清能改什么、Debug 最小复现�
 - [[harness-engineering]] — Vibe Coding 的规划驱动理念
 - [[claude-code-skills]] — Vibe Coding 技能库属于此生态
 - [[superpowers]] — 同类软件开发方法论
+- [[xbti]] — 用 AI 五分钟生成人格测试小应用，Vibe Coding 的产物型示例

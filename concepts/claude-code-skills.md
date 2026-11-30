@@ -1,10 +1,10 @@
 ---
 title: Claude Code Skills
 created: 2026-04-12
-updated: 2026-04-12
+updated: 2026-11-29
 type: concept
 tags: [agent, tool, platform, open-source]
-sources: [raw/articles/baoyu-skills-readme-2026-04-12.md]
+sources: [raw/articles/baoyu-skills-readme-2026-04-12.md, raw/articles/wechat-codex-10-skills-2026-11-29.md]
 ---
 
 # Claude Code Skills
@@ -41,6 +41,8 @@ Claude Code 的技能/插件系统，允许开发者扩展 Claude Code 的能力
 - [[andrej-karpathy-skills]] — 基于 Karpathy 观察的 Claude Code 行为指南
 - Hermes Agent Skills — 类似架构但更侧重 CLI agent 场景
 
+> 各家的技能格式同源（文件夹 + `SKILL.md`），但分发渠道不同：本页讲 Claude Code 侧的 plugin marketplace 与 `npx skills add`；Codex 侧是「内置 / 官方精选 39 款 `$skill-installer` / 社区 `npx skills add` / 官方插件 65 项」四条并行，且两条安装路径分别落在 `~/.codex/skills` 与 `~/.agents/skills`。对照见 [[codex-skill-ecosystem]]。
+
 ## 创新应用
 Claude Code 技能可结合知识图谱实现高级应用场景，详见 [[ai-knowledge-graph-project-innovation]] 中的 7 个创新方案。
 
@@ -49,3 +51,11 @@ Claude Code 技能可结合知识图谱实现高级应用场景，详见 [[ai-kn
 - [[jim-liu]] — 生态关键人物
 - [[andrej-karpathy-skills]] — 基于 Karpathy 观察的 Claude Code 行为指南
 - [[karpathy-inspired-claude-code-guidelines]] — 四个原则的详细分析
+- [[codex-skill-ecosystem]] — Codex 侧的四条获取渠道与双路径坑
+- [[architecture-diagram-generator]] — 自然语言生成暗色架构图的技能
+- [[better-lark-skill]] — 19 个 lark-* 技能合并成的飞书 CLI 技能（185 个 reference）
+- [[pmwiki-skill]] — 项目 Wiki 文档系统技能
+- [[seo-audit-skill]] — 单页 SEO 审计技能
+- [[howskills]] — 拆解任意 Skill 的元技能
+- [[warp]] — Agent 化的终端
+- [[vibe-coding-cn]] — 中文 Vibe Coding 方法论与技能/提示词体系

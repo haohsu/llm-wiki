@@ -40,3 +40,6 @@ AI 图像生成领域已形成多 provider 竞争格局。基于 [[baoyu-skills]
 ## 相关页面
 - [[baoyu-skills]] — 集成案例
 - [[claude-code-skills]] — 工具分发渠道
+- [[awesome-minimax-h3]] — MiniMax H3 视频生成提示词合集
+- [[ian-xiaohei-illustrations]] — 中文正文配图技能（白底手绘 + 三色批注）
+- [[moneyprinterv2]] — 内容自动化流水线（生成 + 发布）

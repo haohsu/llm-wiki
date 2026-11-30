@@ -147,3 +147,4 @@ fb_data <- load_fb_match_results(country = "ENG", gender = "M",
 
 - [[fjelstul-worldcup-database]] — 世界杯专用结构化数据库，R/CSV/JSON/SQLite 格式
 - [[openfootball-worldcup]] — 世界杯纯文本数据集，Football.TXT 格式
+- [[soccerdata]] — Python 足球数据采集库，8 个数据源统一列名 + 本地缓存

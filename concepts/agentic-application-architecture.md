@@ -135,3 +135,6 @@ confidence: medium
 - [[agent-evaluation-data-flywheel]] — 调优层的具体方法
 - [[claude-code-skills]] — Coding Agent 作为被验证的工程样本
 - [[ag-ui]]、[[agent-protocol-stack]] — 「可暂停/恢复」特征在 Agent↔人协议上的落点（interrupt/resume、状态双向）
+- [[insforge]] — Agent 原生后端平台：把数据库/认证/存储封装成「语义层」
+- [[freellmapi]] — 免费 LLM 聚合代理（LLM 基础设施组件的另一种做法）
+- [[camofox-browser]] — Agent 反检测浏览器服务器（工具层的一个具体实现）

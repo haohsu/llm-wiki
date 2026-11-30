@@ -125,3 +125,9 @@ Harness Engineering 是 2026 年初兴起的工程范式，指围绕 AI Agent �
 - [[openai-harness-engineering]] — OpenAI 实验详情
 - [[anthropic-agent-harness]] — Anthropic 实践
 - [[langchain-agent-harness]] — LangChain 实践
+- [[flue]] — Astro 团队的 TypeScript Agent 框架（内置 Harness、headless、可编程）
+- [[revfactory-harness]] — L3 元工厂：领域描述 → Agent 团队 + 技能
+- [[martin-fowler-harness-engineering]] — Martin Fowler 站上的三层含义与 Feedforward/Feedback 评析
+- [[phil-schmid-agent-harness]] — 2026 年 1 月「Harness 定义这一年」的预言
+- [[craft-agents-oss]] — Agent 团队协作管理平台
+- [[jcode]] — 多会话编码 Agent（多会话工作流）
