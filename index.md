@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-29 | Total pages: 106
+> Last updated: 2026-11-29 | Total pages: 107
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -90,6 +90,7 @@
 - [[pixelfx]] — Patch 的 244 个像素特效库，每个特效都是一小段 JS 代码，双缓冲 + 播种随机 + sprite sheet 导出 + Claude Code 插件（★9.8k，MIT）
 - [[earshot]] — 给编码 Agent 做音效：922 个声音设计从公有领域录音学习、代码合成、听感模型当耳朵，MCP 20 工具（★6k，MIT，纯 CPU）
 - [[ag-ui]] — Agent↔人的交互协议（MCP/A2A 之后第三块拼图）：1.0 用 BCP 14 写行为规范、事件家族 + 双传输、状态双向、前端定义工具、interrupt/resume 人在回路（★22k，MIT，约 22 个框架集成）
+- [[vibe-pay]] — 支付宝 AI 付的 AI 应用收款产品（官方，非第三方）：五产品矩阵、两种模式（原子能力 vs 智能收款套件）、个人账号可申请但独立接入定向开放、费率 0.6%~1% + 0.4%、页面返回不等于权益可用
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉

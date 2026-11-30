@@ -394,3 +394,14 @@
 - 实测核验（api.github.com 2026-11-29）：ag-ui-protocol/ag-ui ★22,095 / fork 2,199 / MIT / TypeScript / 创建 2025-05-07 / pushed 2026-11-27 / 633 open issues；CopilotKit ★39,039。原文标题写「18k star」，属写作时快照，已在页面标注数字漂移
 - 口径差异（已在页面写明）：原文说传输「也可走 WebSocket、webhook」，但 1.0 规范目录只列 HTTP+SSE 与 HTTP+protobuf 两种；原文「900 多」类粗略表述在本篇不适用，事件名与 outcome 语义均按 spec 原文写
 - 未新建：A2A 官方仓库、MCP 规范、A2UI、CopilotKit、Dojo、LangGraph/CrewAI/Mastra 等框架（均属单源提及或被既有页面覆盖，未达独立实体阈值——A2A/A2UI 的语义已并入 agent-protocol-stack）；A2A 若再出现 2 次可单独立页
+
+## [2026-11-29] ingest | Vibe Pay（支付宝 AI 付的 AI 应用收款）
+- Source 1: mp.weixin.qq.com/s/5VaU2YK8kzAPqz_wR2W93Q《个人开发者也能收款了！Vibe pay接入指南》— **正文抓取受阻**：curl 拿到反爬页（无 `js_content`/`rich_media_content`，2.9MB 壳页），浏览器落到 wappoc 环境异常验证页；r.jina.ai 渲染代理 90s 超时。raw 只保存元数据快照（标题 + og:description 全文），frontmatter 标 `capture: metadata-only (antibot)`
+- Source 2–5: 官方文档同日镜像（aipay.alipay.com）— products/vibe-pay.md、docs/vibe-pay.md、docs/vibe-pay/nowpay/nowpay-intro.html、llms.txt（产品索引与 Agent 权限边界）
+- Added raw (5): raw/articles/wechat-vibe-pay-2026-11-29.md、raw/articles/alipay-vibe-pay-{products-vibe-pay, docs-vibe-pay, docs-vibe-pay-nowpay-intro, docs-overview-index}.md-2026-11-29.md；均带 source_url/ingested/sha256 并校验通过
+- Created (中文): entities/vibe-pay.md —— 先给结论（官方出品 + 文章非官方公告）、AI 付五产品矩阵表、两种模式（基础收款能力 vs 智能收款套件）、准入（个人/企业账号 + 独立接入定向开放白名单 + 合作平台名单）、费率与结算（JSAPI 0.6%~1% + 即刻收 0.4%；首次签约未满 90 日次日结算）、接入链路、工程硬约束（页面返回≠权益可用、quota.query/purchase.consult、权益绑登录身份、私钥只在服务端、沙箱≠上线、套件不接管业务逻辑、llms.txt 的 Agent 支付边界）、局限（名称撞车、品类边界、合规成本）
+- Updated: concepts/agents-as-customers.md（新增「支付端的基础设施」小节 + 补 llms.txt 到 sources，bump updated）、concepts/agent-protocol-stack.md（开放问题新增「支付算不算第四条边界」，链到 vibe-pay）
+- Updated index: +1 摘要；Total pages 106 → 107（实测 84 entities + 23 concepts）
+- 实测核验（2026-11-29）：npm `@alipay/alipay-aipay` 存在，latest 2.0.2（发布 2026-11-28），maintainers 含 `pub_alipay_npm`、fengmk2、killagu → 官方 scope；官网页脚主体「支付宝（杭州）数字服务技术有限公司」、备案 沪ICP备15027489号
+- 口径差异（已写进页面）：文章「审核通过前每天只能收 1000 块」在官方 llms-full.txt（1.38 MB）中**检索不到**任何 1000 元/日限额条目 → 记为作者个人经验、不作规则；文章提到的 `agy` 是 Google Antigravity CLI（Gemini 系编码 Agent）
+- 未新建：Agent Pay / Skill Pay / Machine Pay / Token Pay 各自的产品页（本篇只作矩阵一行，均属单源文档、非本次主轴；若后续出现独立材料再拆页）；支付宝公司、蚂蚁集团等主体页
