@@ -427,3 +427,18 @@
 - Updated: entities/mattpocock-skills.md（新增「2026-11 仓库现状（API 核对）」：目录重组为 engineering/productivity、writing-plans 不在此仓库、旧 15 技能清单已过时）、entities/superpowers.md（新增 Codex 实测与归属澄清）、concepts/claude-code-skills.md（新增 Codex 侧渠道对照段 + 反链）、entities/agents-md.md（技能会淘汰 vs 规范可迁移）
 - Updated index: +1 concept 摘要；Total pages 107 → 108（实测 84 entities + 24 concepts）
 - 未新建：Codex 本体、anthropics/skills、openai/plugins、openai/skills、vercel-labs/skills 等仓库（均为单源提及或已被既有页覆盖；find-skills 与 plugin-eval 属工具名，未达实体阈值）
+
+## [2026-12-04] ingest | Paperclip（多 Agent 公司的控制面）
+- Source 1: api.github.com `/repos/paperclipai/paperclip/readme`（Accept: raw）— README 全文 600 行；`/git/trees/master?recursive=1` 拿到 16,995 个 blob 的全量目录树（truncated=false）
+- Source 2: `doc/PRODUCT.md` 全文 656 行（公司/Agent/任务模型、心跳四类执行方式、Cases、Routine 责任归属、UI 行为细则）
+- Source 3: `docs/adapters/overview.md` 全文（12 个内置 adapter 的类型键、Hermes local vs gateway、沙箱凭证归属、反馈粒度三档、UI parser 契约）
+- Source 4: `doc/architecture/paperclip-runner.md` ADR 全文（PRP v1 over WebSocket、bootstrap ticket 绑定、JSON Schema 权威 + TS/Rust 对拍、语义动作授权、结果不可信声明）
+- Source 5: 实测元数据快照（api.github.com + npm registry + git tree 统计）
+- 抓取路径记录：api.github.com 在读完 tree 后触发未认证限流（60/h，IP 218.25.32.210），raw.githubusercontent 在国内网络反复超时/返回 301，最终用 web_extract 取到 3 份文档正文；`doc/AGENT_LIFECYCLE.md` 报 404（该路径在 tree 里存在，但 raw 取不到，未强取，正文不引用该文件）
+- Added raw (5): raw/articles/paperclip-README-2026-12-04.md（607 行）、paperclip-doc-PRODUCT-2026-12-04.md（663 行）、paperclip-docs-adapters-overview-2026-12-04.md（146 行）、paperclip-doc-runner-adr-2026-12-04.md（292 行，省略 macOS SSH 一节并在 frontmatter 标注）、paperclip-github-metadata-2026-12-04.md（73 行，标注 capture: metadata-snapshot）；五份均带 source_url/ingested/sha256，落盘后重算校验全部通过（sha256 口径 = frontmatter 之后的正文字节）
+- Created (中文): entities/paperclip.md（197 行）—— 定位（「OpenClaw 是员工，Paperclip 是公司」）、关键数据表、四根柱子、数据模型与「因为链」目标血统、心跳执行模型（合并队列/原子领取/有界恢复/用量落账）、12 个 adapter 表与 Hermes 双 adapter 差异、反馈粒度三档、Runner 控制面分离（PRP/bootstrap ticket/语义动作/终态裁决）、治理与成本（多维预算硬停是事后闸门而非租约）、Agent Companies 可移植公司包、仓库自身形态（.agents 40+ 技能、maps/、500+ 份 dated plans）、生态位表、与九类管理对象的逐条对照、局限与风险
+- Updated: concepts/agentic-os.md（新增「实例对照：Paperclip」节：五强四弱 + 「自称 Agentic OS 但按判据是控制面而非系统层」的结论；补 sources、关联加一行、bump updated）、entities/multica.md（生态位加 vs Paperclip 一条 + 相关页面反链、bump updated）、index.md（+1 摘要，Total pages 108 → 109）
+- 实测核验（2026-12-04）：★119,236 / fork 19,871 / open issues 6,948 / created 2026-03-02 / MIT / TypeScript / size 576 MB；npm `paperclipai` latest `2026.1202.0`（2026-12-03 发布，maintainer `dotta`），另有 beta/nightly/canary 三通道 → 按天滚动发布；仓库自述「合并 2,700+ PR」为 README 口径，未独立核验
+- 口径差异（已写进页面）：README 把第四根柱子命名为「Agentic OS」，但按其自身描述（治理在应用层、预算按已记录花费硬停）与 agentic-os 的「三条下沉判据」相比只满足复用性/可验证性，故页面判定为「控制面而非系统层」，未采信其自我命名；`gemini_local` 在 adapter 文档中标注 experimental；`paperclip_runner` 为默认关闭的实验特性
+- 未新建：OpenClaw、Claude Code、Codex、ACP/ACPX、Agent Companies 规范（agentcompanies.io）、companies.sh、Paperclip Labs 公司页 —— 前四者已被既有页面覆盖或属单源工具名，Agent Companies 虽成体系但本次仅一份来源，按阈值留待第二来源
+- 顺带发现（未处理，留待下轮 lint）：index.md 中 `lwn-using-llms-python-bugs`、`talk-python-self-hosting` 两条指向不存在的页面（HARD 断链 2，非本次引入）

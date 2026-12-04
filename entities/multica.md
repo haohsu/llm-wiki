@@ -1,7 +1,7 @@
 ---
 title: Multica
 created: 2026-04-14
-updated: 2026-04-14
+updated: 2026-12-04
 type: entity
 tags: [company, open-source, agent, product, platform]
 sources: [raw/articles/multica-readme-2026-04-14.md]
@@ -94,6 +94,7 @@ Multica 在 AI 编码 Agent 管理赛道中占据独特位置：
 - vs **Linear / Jira**：Multica 的 Issue 可以被 Agent 直接领取和执行，不只是项目管理
 - vs **GitHub Copilot Workspace**：Multica 厂商中立，支持多 Provider
 - vs **[[langchain-agent-harness|LangChain DeepAgents]]**：LangChain 是 Harness 库，Multica 是完整的管理平台
+- vs **[[paperclip]]**（119k stars）：两者都把 Agent 当团队成员，但抽象层级不同 —— Multica 的单位是「Issue 上的队友」，Paperclip 的单位是「一家有目标、预算、审批的组织」，后者把 org chart 与治理做成第一等对象
 
 核心差异化：**将 Agent 作为一等团队成员纳入项目管理流程**，而非仅仅作为代码生成工具。
 
@@ -110,3 +111,4 @@ Multica 在 AI 编码 Agent 管理赛道中占据独特位置：
 - [[harness-engineering]] — Harness Engineering 是 Multica 的理论基础
 - [[agent-harness-patterns]] — Agent Harness 实践模式
 - [[claude-code-skills]] — Claude Code 技能生态（Multica 支持的 Provider 之一）
+- [[paperclip]] — 同赛道的组织级控制面，抽象层级更高一层

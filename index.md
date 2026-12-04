@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-11-29 | Total pages: 108
+> Last updated: 2026-12-04 | Total pages: 109
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -91,6 +91,7 @@
 - [[earshot]] — 给编码 Agent 做音效：922 个声音设计从公有领域录音学习、代码合成、听感模型当耳朵，MCP 20 工具（★6k，MIT，纯 CPU）
 - [[ag-ui]] — Agent↔人的交互协议（MCP/A2A 之后第三块拼图）：1.0 用 BCP 14 写行为规范、事件家族 + 双传输、状态双向、前端定义工具、interrupt/resume 人在回路（★22k，MIT，约 22 个框架集成）
 - [[vibe-pay]] — 支付宝 AI 付的 AI 应用收款产品（官方，非第三方）：五产品矩阵、两种模式（原子能力 vs 智能收款套件）、个人账号可申请但独立接入定向开放、费率 0.6%~1% + 0.4%、页面返回不等于权益可用
+- [[paperclip]] — Paperclip Labs 开源的多 Agent 公司控制面（★119k，MIT）：公司/目标/org chart/预算/审批为一等对象，12 个 adapter（含 hermes_local / hermes_gateway），心跳驱动执行 + Rust Runner 分离控制面
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉

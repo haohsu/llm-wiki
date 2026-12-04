@@ -1,10 +1,10 @@
 ---
 title: Agentic OS（智能体操作系统）
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-04
 type: concept
 tags: [architecture, agent, platform, trend, prediction]
-sources: [raw/articles/aliyun-ai-agent-handbook-toc-2026-11-14.md, raw/articles/aliyun-ai-agent-handbook-README-2026-11-14.md]
+sources: [raw/articles/aliyun-ai-agent-handbook-toc-2026-11-14.md, raw/articles/aliyun-ai-agent-handbook-README-2026-11-14.md, raw/articles/paperclip-README-2026-12-04.md]
 confidence: medium
 ---
 
@@ -96,6 +96,15 @@ confidence: medium
 
 **强制边界 vs 观测边界**是这一章最实用的一条纪律：一项边界只有同时满足"覆盖全部可用路径（入口、凭证、网络与 DNS、文件与 IPC、子进程、原生工具、后台任务与子 Agent、交互控制台）+ 判定组件不可用时 fail-closed + 通过负向测试证明绕过被拒绝"，才能叫**强制边界**；任何一条不满足，就只能叫**观测边界**。同理"只读接入"是**需要证明的结论**，没有"写路径不可达"的负向测试时，准确说法是"未观察到写操作"。接入能力分四类：外部边界强制、包装器中介（依赖被接入方是否绕过）、仅观测、不支持。
 
+## 实例对照：Paperclip
+
+抽象定义最容易空转，[[paperclip]] 是目前能逐条卡这套对象最完整的开源实现：公司目标 → 组织树 → 任务层级 → 心跳执行，adapter 决定「谁来跑」，服务端保留身份/策略/预算/证据。逐条对照的结果是**五强四弱**：
+
+- 强：Agent 身份（密钥 + 短期 run JWT + 责任人归因）、Run（带日志/用量/终态裁决）、Workspace（git worktree 与沙箱）、Skill（版本历史与评测）、Tool（MCP 网关三态权限）；
+- 弱：Budget Lease（按已记录花费事后硬停，不是预扣租约）、Policy（治理在应用层，不是被约束方之外的强制点）、Session（随 adapter 漂移）、Evidence（未显式区分计划中/已发出/已确认三态）。
+
+这正好落在本章「下沉判据」的判断题上：Paperclip 做了 ①复用性与 ③可验证性覆盖到的部分，把 ②强制性（预算上限、权限、网络出站）仍留在应用层实现 —— 它自称第四根柱子是 Agentic OS，但按定义衡量，它是**控制面而非系统层**，与 [[agentic-application-architecture]] 的边界更贴近。
+
 ## 七个开放问题（30.7）
 
 Run 对象落在哪一层；Agent 身份与委派链如何跨组织传递；副作用与幂等性能否成为可机读元数据；沙箱与工作区的成本—隔离曲线在 Agent 负载下的最优点；共享状态（KV Cache/长期记忆/技能库）如何既复用又不越界；评估如何从离线数据集走向**系统级基准**（承载量、恢复时间、干扰、单位成本）；自进化的变更边界（Agent 能否改自己的 Skill/Prompt/Harness，需要什么证据）。每个问题书中都给了"判断进展的标志"，便于一年后校准。
@@ -107,3 +116,4 @@ Run 对象落在哪一层；Agent 身份与委派链如何跨组织传递；副�
 - [[agents-as-customers]] — Agent 成为独立实体，与"Agent 身份/授权/委派链"同源
 - [[agent-evaluation-data-flywheel]] — 开放问题六（离线评估 → 系统级基准）的另一端
 - [[interop-bench]] — 一个具体的"系统级能力测量"尝试
+- [[paperclip]] — 上述九类管理对象的一个开源实现，逐条对照见「实例对照」节
