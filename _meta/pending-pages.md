@@ -11,7 +11,7 @@
 | askjo (jo-inc) | `entities/camofox-browser.md` | 作者团队署名，非主体 | 该团队第二个项目出现 |
 | OpenRouter | `entities/freellmapi.md`、`entities/9router.md` | 只作上游提供商提及 | 出现 OpenRouter 定价/路由机制材料 |
 | llama.cpp | `entities/freellmapi.md` | 只作可选后端提及 | 出现本地推理部署材料（量化/GGUF） |
-| Hermes Agent | `entities/hermes-web-ui.md`、`entities/freellmapi.md` | 本 wiki 的运行环境本身，缺一手来源 | 官方文档/更新日志被单独 ingest 时 |
+| Hermes Agent | `entities/hermes-web-ui.md`、`entities/freellmapi.md`、`entities/hindsight.md` | 本 wiki 的运行环境本身，缺一手来源；Hindsight 的 Hermes 插件 README（2026-12-04）已含插件目录、`memory.provider` 激活、`kind: exclusive`、venv 依赖与 gateway 重启等机制描述，可作素材 | 官方文档/更新日志被单独 ingest 时；或需要对外解释「Hermes 记忆 provider 机制」时 |
 | Archon | `entities/revfactory-harness.md` | 表格里的同层项目，无材料 | 出现 Archon 的 harness 材料 |
 | youtube-content | `entities/moneyprinterv2.md` | 是 Hermes 内置技能，不是 wiki 实体 | 若技能本身被写成独立页（技能目录类页面） |
 | xurl | `entities/moneyprinterv2.md` | 同上（Hermes 内置技能） | 同上 |

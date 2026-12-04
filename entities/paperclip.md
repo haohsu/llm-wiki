@@ -4,7 +4,7 @@ created: 2026-12-04
 updated: 2026-12-04
 type: entity
 tags: [company, open-source, agent, platform, product, strategy]
-sources: [raw/articles/paperclip-README-2026-12-04.md, raw/articles/paperclip-doc-PRODUCT-2026-12-04.md, raw/articles/paperclip-docs-adapters-overview-2026-12-04.md, raw/articles/paperclip-doc-runner-adr-2026-12-04.md, raw/articles/paperclip-github-metadata-2026-12-04.md]
+sources: [raw/articles/paperclip-README-2026-12-04.md, raw/articles/paperclip-doc-PRODUCT-2026-12-04.md, raw/articles/paperclip-docs-adapters-overview-2026-12-04.md, raw/articles/paperclip-doc-runner-adr-2026-12-04.md, raw/articles/paperclip-github-metadata-2026-12-04.md, raw/articles/hindsight-integration-paperclip-2026-12-04.md]
 ---
 
 # Paperclip
@@ -147,6 +147,7 @@ Paperclip server ──PRP v1 over WebSocket(/api/runner/v1/connect/:runId)─�
 | [[craft-agents-oss]] | 后者偏个体多任务与文档中心化；Paperclip 的单位是组织与目标血统 |
 | [[aliyun-ai-agent-handbook|Agentic OS 理论]] | 理论给出「不持有任务语义的系统层」抽象；Paperclip 是这一抽象目前最完整的开源实例，但把治理留在应用层而非 OS 层 |
 | Harness 框架（[[harness-engineering]]） | Paperclip 明确「不告诉你怎么造 Agent」，只规定怎么运营一家由 Agent 组成的公司 —— 这与 Harness 决定模型看到什么的职责正交 |
+| [[hindsight]] | 记忆层的对口实现：官方维护 `hindsight-paperclip` 插件，按 company+agent 建 bank，补上 Roadmap 里 🟡 的「Memory / Knowledge」 |
 | 直接用 Asana / Linear 接 Agent | 官方承认差异在工程细节：谁抢到了任务、会话怎么续、成本怎么盯、治理怎么落地 |
 
 ## 与「九类管理对象」的对照
@@ -187,6 +188,7 @@ Paperclip server ──PRP v1 over WebSocket(/api/runner/v1/connect/:runId)─�
 - [[agents-md]] — Agent Companies 包里的 `AGENTS.md` 与项目级 AGENTS.md 同源
 - [[agent-evaluation-data-flywheel]] — Skill Studio 的评测、保存输入、绩效评估对应飞轮里的黄金集与 Badcase 环节
 - [[hermes-web-ui]] — Hermes 在本项目里既是 adapter（`hermes_local` / `hermes_gateway`）也是被编排对象
+- [[hindsight]] — 第三方记忆插件，演示 Paperclip 插件系统怎么给 Agent 加长期记忆
 
 ## 来源
 

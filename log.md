@@ -442,3 +442,20 @@
 - 口径差异（已写进页面）：README 把第四根柱子命名为「Agentic OS」，但按其自身描述（治理在应用层、预算按已记录花费硬停）与 agentic-os 的「三条下沉判据」相比只满足复用性/可验证性，故页面判定为「控制面而非系统层」，未采信其自我命名；`gemini_local` 在 adapter 文档中标注 experimental；`paperclip_runner` 为默认关闭的实验特性
 - 未新建：OpenClaw、Claude Code、Codex、ACP/ACPX、Agent Companies 规范（agentcompanies.io）、companies.sh、Paperclip Labs 公司页 —— 前四者已被既有页面覆盖或属单源工具名，Agent Companies 虽成体系但本次仅一份来源，按阈值留待第二来源
 - 顺带发现（未处理，留待下轮 lint）：index.md 中 `lwn-using-llms-python-bugs`、`talk-python-self-hosting` 两条指向不存在的页面（HARD 断链 2，非本次引入）
+
+## [2026-12-04] ingest | Hindsight（Agent 长期记忆系统）
+- Source 1: GitHub 仓库页 HTML（curl 直连超时，改用 web_extract）— 拿到 64.7k stars / 7.5k forks / 294 contributors / 80 releases / v1.3.1 / 4,473 commits / 语言构成
+- Source 2: `README.md` 全文 463 行（四类记忆、三操作、observations、心智模型与 pages、决策模型、bank、集成、部署、生产运行）
+- Source 3: 论文 arXiv 2512.12818 摘要 + 作者 + 引言节录（capture: abstract-and-metadata，PDF 未抓）
+- Source 4: `hindsight-integrations/hermes/README.md` 全文 626 行（Hermes 记忆 provider 插件：安装、三模式、2026-09-23 迁移、依赖冲突、排障）
+- Source 5: `hindsight-integrations/paperclip/README.md` 全文（Paperclip 插件：事件挂钩、bank 粒度、Agent 工具）
+- Source 6: 实测元数据快照（ungh.dev 代理 + 仓库页 + PyPI + git tree）
+- 抓取路径记录：api.github.com 本轮仍处于未认证限流（IP 218.25.32.210），改走 **ungh.dev**（`/repos/...` 与 `/files/main`）拿元数据与 5,651 个文件的树；raw.githubusercontent 直连 curl 仍超时，文档正文全部用 web_extract 取回；jsdelivr 依旧只回 302（与 wiki 技能里记的坑一致）
+- Added raw (5): hindsight-README-2026-12-04.md（470 行，去掉 1 行 umami 追踪像素并在 frontmatter 标注）、hindsight-arxiv-2512.12818-2026-12-04.md、hindsight-integration-hermes-2026-12-04.md（633 行）、hindsight-integration-paperclip-2026-12-04.md、hindsight-github-metadata-2026-12-04.md；五份均带 source_url/ingested/sha256，落盘后重算校验通过
+- Created (中文): entities/hindsight.md —— 概述与「它反对什么」（证据/推断混同、长时程组织、不可追溯更新）、关键数据表、四类记忆、三操作（retain 的 LLM 抽取成本、recall 四路融合、reflect）、observations 的 refine 语义、心智模型「一次 DB 读」、banks（隔离/disposition/模板/多语言/Memory Defense）、三个自托管小模型、工程形态表、**与 Hermes 的关系**、**与 Paperclip 的关系**、**与可审计记忆金字塔的逐维对照**、生态位、局限与风险
+- Updated: concepts/auditable-memory-pyramid.md（新增「另一种实现：Hindsight（证据放结构里）」节 + 关联反链 + sources，bump updated）、entities/paperclip.md（生态位加 Hindsight 一行、相关页面反链、sources 加插件 README，bump updated）、entities/hermes-web-ui.md（生态关系补记忆 provider 一行，bump updated）、_meta/pending-pages.md（Hermes Agent 行补「已有 Hindsight 插件 README 作素材」）、index.md（+1 摘要，Total pages 109 → 110）
+- 实测核验（2026-12-04）：★64,602 / fork 7,448 / watcher 122 / created 2025-10-30 / pushed 2026-12-03 / MIT / Python 69.6% + TS 16.9% / 5,651 文件 / 48 个集成目录；PyPI `hindsight-api` 1.3.1（86 个版本）、`hindsight-client` 1.3.1（85 个版本），requires_python >=3.11
+- 口径差异（已写进页面）：① 基准三套数字互不可比 —— 论文 LongMemEval 91.4% / LoCoMo 89.61%，文档活榜 LongMemEval-S 94.6% / LoCoMo 92.0%，README 对比图另标「as of January 2026」，页面并列记录不作同一结论；② README 称「60+ integrations」，仓库内实为 48 个集成目录；③ 组织从 vectorize-io 改为 hindsightai，但 npm scope（@vectorize-io/*）、Go module 路径、容器镜像域名各不相同，安装命令按生态分裂
+- 与本 wiki 的直接关系：Hindsight 是 Hermes 插件目录里的记忆 provider（2026-09-23 由 Hermes 核心移出，改由 Hindsight 团队维护），三模式（cloud / local_embedded / local_external），激活靠 config.yaml 的 `memory.provider` 而非 plugins enable
+- 未新建：Mem0 / Zep / pgvector / Oracle AI Database / LiteLLM / Dify / OpenClaw / Vectorize.io 公司页 —— 均为单源对比物或工具名，未达实体阈值；Hermes Agent 仍留待建队列（本轮只有第三方视角的素材）
+- 本轮未处理：index.md 中 `lwn-using-llms-python-bugs`、`talk-python-self-hosting` 两条旧断链仍在（沿用上轮记录）

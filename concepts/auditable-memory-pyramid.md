@@ -1,10 +1,10 @@
 ---
 title: 可审计记忆金字塔（L1/L2/L3）
 created: 2026-11-14
-updated: 2026-11-14
+updated: 2026-12-04
 type: concept
 tags: [agent, data, architecture, tool, trend]
-sources: [raw/articles/deeptutor-README-CN-2026-11-14.md, raw/articles/deeptutor-architecture-docs-2026-11-14.md]
+sources: [raw/articles/deeptutor-README-CN-2026-11-14.md, raw/articles/deeptutor-architecture-docs-2026-11-14.md, raw/articles/hindsight-README-2026-12-04.md]
 confidence: medium
 ---
 
@@ -31,6 +31,20 @@ Memory Graph 把金字塔可视化：L3 在中心、L2 在中环、L1 在外圈�
 3. **与数据飞轮同构**：L1 很像飞轮里的 Trace，L2/L3 像 Pipeline 加工出的样本与结论，只是对象是"学习者"而不是"任务"。差别在于飞轮为**改进 Agent** 服务，金字塔为**改进体验**服务——见 [[agent-evaluation-data-flywheel]]。
 4. **结构化 ≠ 向量化**：Memory（Agent 运行中生成的经验）与 Knowledge（组织既有内容）在这里分得很清——前者进金字塔，后者进知识库（带权限过滤与时效管理）。[[agentic-application-architecture]] 专门说明这两者的治理责任不同，塞进同一个向量库会同时失去两类治理。
 
+## 另一种实现：Hindsight（证据放结构里）
+
+[[hindsight]] 是同构的三层，但把赌注押在相反的地方 —— 用数据库而非文件，用带证据边的记录而非可读文件来保证可追溯：
+
+| 维度 | 本页（文件系统） | Hindsight |
+| --- | --- | --- |
+| L1 / 第一层 | 只追加的 trace 文件 | 原始 memory（world / experience fact），入库即向量化 |
+| L2 / 第二层 | 按面整理的 facts，每条引用 L1 | Observation：合并后的信念，带引文与证据计数 |
+| L3 / 第三层 | 画像/偏好综合 | Mental model / Page：对某问题的常驻答案（一次 DB 读，不调 LLM） |
+| 更新语义 | 文件覆写、可去重 | refine 而非覆盖，保留信念演变 |
+| 可读性 | 默认可 `cat` | 主存是黑箱，靠 UI 或导出的 markdown 补 |
+
+值得从这里借的一点：**新证据到达时是 refine 既有信念（加强/削弱/扩展），不是覆盖**。文件系统派目前靠「可回看原文」兜底，但缺少「这条结论被哪几次证据修改过」的记录结构；Hindsight 的 proof count 与引文正好补这一层。反过来，金字塔派的可删除性（用户能直接删掉错误印象）在数据库实现里是产品功能而非默认能力，需要显式设计。
+
 ## 代价
 
 - **读写成本与扩展性**：文件 + 摘要整合在个人/小团队规模下清晰，在多用户、百万级事件时通常要退化为"热冷分层 + 索引"，否则读取与整合都会变慢。
@@ -51,3 +65,4 @@ Memory Graph 把金字塔可视化：L3 在中心、L2 在中环、L1 在外圈�
 - [[agent-evaluation-data-flywheel]] — Trace→样本→结论的同构结构
 - [[agentic-application-architecture]] — Memory vs Knowledge 的治理分工
 - [[personalized-tutoring-agent]] — 金字塔是该框架"动态学习者记忆"的实现
+- [[hindsight]] — 同构三层的数据库实现（证据放结构里），对照见「另一种实现」节
