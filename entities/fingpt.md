@@ -30,6 +30,6 @@ AI4Finance 的开源**金融大语言模型栈**（FinLLM 微调，非交易系�
 
 ## 相关页面
 
-- [[FinRobot]] — 同门上层 agent 平台
+- [[finrobot|FinRobot]] — 同门上层 agent 平台
 - [[llm-trading-ecosystem]] — 技术路线近亲一节
 - [[trading-agents]] — 辩论制框架对照

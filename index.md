@@ -2,7 +2,7 @@
 
 > Content catalog. Every wiki page listed under its type with a one-line summary.
 > Read this first to find relevant pages for any query.
-> Last updated: 2026-12-04 | Total pages: 110
+> Last updated: 2026-12-08 | Total pages: 113
 
 ## Entities
 - [[agents-md]] — 项目根目录的通用 Agent 指令格式标准
@@ -77,8 +77,6 @@
 - [[worldfootballr]] — R 足球数据抓取包，75 个函数覆盖 FBref/Transfermarkt/Understat，⚠️ 已归档
 - [[xbti]] — 开源人格测试引擎，15 维度 + 曼哈顿距离匹配，5 分钟创建自定义 BTI
 - [[cloudflare-agent-customers]] — Cloudflare 让 Agent 成为一等客户（注册/付费/部署）
-- [[lwn-using-llms-python-bugs]] — LWN文章《使用LLMs发现Python C扩展中的Bug》，介绍基于Claude Code插件的系统方法发现并修复Bug成果。
-- [[talk-python-self-hosting]] — 《自主托管应用的未来》（Self-hosting Apps for Python People）播客讨论了如何结合 Docker Compose 和 Tailscale 管理本地服务，提升隐私与可控性。
 - [[awesome-minimax-h3]] — 同作者的 MiniMax H3 视频生成提示词合集，6 大类别（教育/纪录片/动作/喜剧/音乐/社区），早期阶段（2026-08-12 创建）
 - [[market-research-cockpit]] — 一屏式实时行情驾驶舱 mrd（★306，MIT）：全球指数/商品/美债/板块资金流/产业链/大模型 token 追踪，内置零 Key MCP server，作者为"7 个 AI agent 运维的一人公司" Gavin's Lab
 - [[baostock]] — 国内完全免费的 A 股历史数据平台（1990 起 + 5/15/30/60 分钟线、复权因子与三表），日线 17:30 更新，无 tick/Level-2
@@ -93,6 +91,9 @@
 - [[vibe-pay]] — 支付宝 AI 付的 AI 应用收款产品（官方，非第三方）：五产品矩阵、两种模式（原子能力 vs 智能收款套件）、个人账号可申请但独立接入定向开放、费率 0.6%~1% + 0.4%、页面返回不等于权益可用
 - [[paperclip]] — Paperclip Labs 开源的多 Agent 公司控制面（★119k，MIT）：公司/目标/org chart/预算/审批为一等对象，12 个 adapter（含 hermes_local / hermes_gateway），心跳驱动执行 + Rust Runner 分离控制面
 - [[hindsight]] — Agent 长期记忆系统（★64.6k，MIT，前身 Vectorize.io）：四类记忆（世界事实/经历/观察/心智模型）+ retain/recall/reflect 三操作，四路检索 + 信念 refine 而非覆盖，自带三个小模型；是 Hermes 插件目录里的记忆 provider，也有 Paperclip 插件
+- [[archify]] — 把想法/计划/代码库变成可交互离线 HTML 的 Agent 技能（★105k，Apache-2.0）：10 种图 + 4 式一页解释页 + 1080p 故事视频 + PR 走查 + 内置代码架构诊断；typed JSON IR 与「校验不过不交付」的闸门是它与同类技能的分水岭
+- [[ai-launchpad-marketplace]] — Kenneth Liao 的 Claude Code 第三方插件市场（★129，无 LICENSE）：5 个插件（含 21 技能的 creator-stack 与带持久记忆的 Elle 助理），价值在 CONVENTIONS.md 的插件/技能分类规范与「原生上下文投递 + 自审计」记忆写法
+- [[media-master]] — 用 git submodule 捆绑三个下载技能（音乐 Hi-Res / 网盘资源 / 电子书）的 Claude Code 工具包（★6，MIT，2026-02 后停更）：值得记的是 submodule+rsync+symlink 的打包形态与 getpass/单一 .env 的凭证硬化范式，法律风险需自行评估
 
 ## Concepts
 - [[four-panel-comic-skill]] — 四格漫画生成方法论：结构化提示词 + 视觉隐喻 + 哲理升华，灵感来自宝玉

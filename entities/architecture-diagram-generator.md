@@ -1,10 +1,10 @@
 ---
 title: architecture-diagram-generator
 created: 2026-05-10
-updated: 2026-05-10
+updated: 2026-12-08
 type: entity
 tags: [open-source, agent, tool, product]
-sources: [https://github.com/Cocoon-AI/architecture-diagram-generator]
+sources: [https://github.com/Cocoon-AI/architecture-diagram-generator, raw/articles/archify-readme-2026-12-08.md]
 ---
 
 # Architecture Diagram Generator
@@ -101,6 +101,22 @@ Use your architecture diagram skill to create an architecture diagram from this 
 | 安装方式 | Claude Skill（claude.ai / CLI） | Claude Code Skill |
 | 适合场景 | 系统架构展示、技术文档 | 通用图表、白板协作 |
 
+## 与 [[archify]] 的差距（2026-12 实测）
+
+同为「自然语言 / 代码库 → 独立 HTML 架构图」的技能，量级差了一个数量级：
+
+| 维度 | architecture-diagram-generator | [[archify]] |
+|---|---|---|
+| stars | 4,833 | 105,173 |
+| 图表类型 | 架构图专精 | 10 种（含 ERD / class / timeline / waterfall） |
+| 生成路径 | 模型直接写 HTML + 内联 SVG | typed JSON IR → 渲染器 |
+| 交付门 | 无校验，直接落盘 | schema / 布局 / 间隙三类校验，失败保留 last-good |
+| 代码理解 | 借外部工具（Cursor 等）生成描述 | 内置 Code Analysis（7 种语言的静态分析 + 依赖星图） |
+| 主题 | 暗色固定 | 明暗双主题 + 多视觉预设 + 7 种内置语言 |
+| 发布节奏 | 单次发布型 | 按天滚动（2026-09 至 12 已发 3.0→3.3.5） |
+
+差距不在「会不会画图」，而在**交付前是否有验证闸门**、以及**是否把图表与代码结构诊断挂钩**——这两条是本页这个轻量技能没有、也难以补上的部分。
+
 ## 适用场景
 
 - 快速生成系统架构图（无需设计技能）
@@ -118,6 +134,7 @@ Use your architecture diagram skill to create an architecture diagram from this 
 ## 相关页面
 
 - [[excalidraw-diagram-generator]] — 同类图表生成技能，支持更多图表类型
+- [[archify]] — 同路线但重得多的实现（10 种图 + 代码诊断 + 交付校验）
 - [[baoyu-skills]] — baoyu-diagram 同类 SVG 图表生成
 - [[claude-code-skills]] — 属于 Claude Code 技能生态
 - [[knowledge-as-code]] — 架构图是知识可视化的重要形式

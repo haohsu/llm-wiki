@@ -1,10 +1,10 @@
 ---
 title: Claude Code Skills
 created: 2026-04-12
-updated: 2026-11-29
+updated: 2026-12-08
 type: concept
 tags: [agent, tool, platform, open-source]
-sources: [raw/articles/baoyu-skills-readme-2026-04-12.md, raw/articles/wechat-codex-10-skills-2026-11-29.md]
+sources: [raw/articles/baoyu-skills-readme-2026-04-12.md, raw/articles/wechat-codex-10-skills-2026-11-29.md, raw/articles/ai-launchpad-marketplace-readme-2026-12-08.md, raw/articles/archify-readme-2026-12-08.md, raw/articles/media-master-readme-2026-12-08.md]
 ---
 
 # Claude Code Skills
@@ -36,6 +36,18 @@ Claude Code 的技能/插件系统，允许开发者扩展 Claude Code 的能力
 - 图像生成技能趋向 **多 provider 统一接口**
 - SVG 手写 > 图像模型生成（更可控、可编辑）
 
+## 打包与分发形态（2026-12 三个实例）
+
+同样「文件夹 + `SKILL.md`」的格式，落地成产品时走向三条路：
+
+| 形态 | 实例 | 单位 | 同步方式 | 代价 |
+|---|---|---|---|---|
+| 第三方市场 | [[ai-launchpad-marketplace]] | 插件（5 个，其中一个含 21 技能） | `/plugin marketplace add`，**自动更新默认关闭** | 想用一个技能也得整包装 |
+| 单仓多技能 / 技能即产品 | [[archify]]（105k stars）、[[baoyu-skills]] | 技能（`npx skills add <url> --skill <name>`） | 按天滚动发版，独立的 stable manifest 做更新提醒 | 仓库体量大（archify 2 GB），靠 skill-only 压缩包缓解 |
+| 多仓捆绑 | [[media-master]] | 技能（3 个独立仓 + submodule） | `sync.sh` + `rsync` 排除 `.venv/__pycache__/.env` | 子模块用 SSH URL，无 key 装不上；打包仓本身没人 star |
+
+一个可复用的判据：**分发单位越粗，单点更新的代价越高**。`archify` 与 `baoyu-skills` 把技能当独立发行物（各自版本号、各自更新），`media-master` 把子技能当上游、自己只做同步，`ai-launchpad-marketplace` 则把「插件」而非「技能」当发行单位——同一份 `SKILL.md` 规范，三种商业与维护后果。
+
 ## 竞品/同类
 - [[baoyu-skills]] — 当前最流行的 Claude Code 技能集合（14K+ stars）
 - [[andrej-karpathy-skills]] — 基于 Karpathy 观察的 Claude Code 行为指南
@@ -59,3 +71,6 @@ Claude Code 技能可结合知识图谱实现高级应用场景，详见 [[ai-kn
 - [[howskills]] — 拆解任意 Skill 的元技能
 - [[warp]] — Agent 化的终端
 - [[vibe-coding-cn]] — 中文 Vibe Coding 方法论与技能/提示词体系
+- [[archify]] — 技能即产品的最重一例（10 种图 + 代码诊断 + 交付闸门，105k stars）
+- [[ai-launchpad-marketplace]] — 把插件规范和 hook 约定写进仓库的第三方市场
+- [[media-master]] — submodule 捆绑三个下载技能的轻量打包仓

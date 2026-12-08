@@ -17,3 +17,5 @@
 | xurl | `entities/moneyprinterv2.md` | 同上（Hermes 内置技能） | 同上 |
 | llm-wiki | `entities/pmwiki-skill.md` | 指本 wiki 自身，自指页面价值低 | 只在需要对外解释“LLM Wiki 模式”时考虑，勿自指建页 |
 | stable-diffusion-image-generation | `entities/awesome-gpt-image.md` | 内容已被 [[ai-image-generation]] 覆盖 | 出现 SD 专项（模型版本/生态/部署）材料 |
+| lwn-using-llms-python-bugs | 曾长期列在 `index.md`（2026-12-08 移除） | 建过 index 条目却从未落页，属 phantom 断链；摘要在 log 与本表保留 | 出现 LWN 原文（《使用 LLMs 发现 Python C 扩展中的 Bug》）一手材料时建页 |
+| talk-python-self-hosting | 曾长期列在 `index.md`（2026-12-08 移除） | 同上（《Self-hosting Apps for Python People》播客：Docker Compose + Tailscale 自托管） | 出现该集播客的一手材料（shownotes/转录）时建页 |
